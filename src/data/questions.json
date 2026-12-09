@@ -1,0 +1,335 @@
+{
+  "javascript": [
+    [
+      "Which declaration is scoped to its block?",
+      "let",
+      "var",
+      "globalThis",
+      "window"
+    ],
+    [
+      "Which operation schedules a microtask?",
+      "A resolved Promise callback",
+      "setTimeout",
+      "setInterval",
+      "A click event"
+    ],
+    [
+      "What does Object.is(NaN, NaN) return?",
+      "true",
+      "false",
+      "undefined",
+      "NaN"
+    ],
+    [
+      "What does a closure retain?",
+      "Access to its defining lexical scope",
+      "A clone of every global",
+      "A permanent DOM reference",
+      "Only its return value"
+    ],
+    [
+      "Which pattern handles independent asynchronous operations concurrently?",
+      "Promise.all over started promises",
+      "Await each inside a sequential loop",
+      "Wrap values in JSON.stringify",
+      "Call Array.sort first"
+    ]
+  ],
+  "typescript": [
+    [
+      "What does unknown require before accessing a property?",
+      "A type check or narrowing",
+      "A const declaration",
+      "A default export",
+      "A tuple annotation"
+    ],
+    [
+      "Which operator distinguishes variants with a shared literal tag?",
+      "Equality on the discriminant",
+      "A bitwise shift",
+      "Remainder",
+      "Exponentiation"
+    ],
+    [
+      "What does keyof T produce?",
+      "A union of valid keys of T",
+      "All runtime values of T",
+      "A copy of the object",
+      "Only optional fields"
+    ],
+    [
+      "When does a TypeScript interface check incoming JSON?",
+      "It requires an explicit runtime validator",
+      "On JSON.parse automatically",
+      "During declaration merging",
+      "When bundling"
+    ],
+    [
+      "Which type helps detect a missing case in an exhaustive switch?",
+      "never",
+      "unknown",
+      "any",
+      "object"
+    ]
+  ],
+  "python": [
+    [
+      "Which object can serve as a dictionary key?",
+      "A tuple of integers",
+      "A list",
+      "A dictionary",
+      "A mutable set"
+    ],
+    [
+      "How often is a function default argument evaluated?",
+      "Once when the function is defined",
+      "Once per loop",
+      "At every call",
+      "At program exit"
+    ],
+    [
+      "What does yield create in a normal function?",
+      "A generator function",
+      "A new thread",
+      "A copied list",
+      "A static method"
+    ],
+    [
+      "What does a context manager guarantee on normal or exceptional exit?",
+      "Its exit hook is called",
+      "All exceptions are discarded",
+      "Every file is deleted",
+      "The process restarts"
+    ],
+    [
+      "Which method streams a large text file line by line?",
+      "Iterate the open file",
+      "Call read() first",
+      "Call readlines() first",
+      "Call list(file) first"
+    ]
+  ],
+  "sql": [
+    [
+      "Which clause filters groups after aggregation?",
+      "HAVING",
+      "WHERE",
+      "FROM",
+      "ORDER BY"
+    ],
+    [
+      "Which join preserves unmatched left rows?",
+      "LEFT JOIN",
+      "INNER JOIN",
+      "CROSS JOIN only",
+      "INTERSECT"
+    ],
+    [
+      "How do you find missing values?",
+      "IS NULL",
+      "= NULL",
+      "!= NULL",
+      "LIKE NULL"
+    ],
+    [
+      "Which expression counts every row?",
+      "COUNT(*)",
+      "COUNT(nullable_column)",
+      "SUM(nullable_column)",
+      "MAX(id)"
+    ],
+    [
+      "What does a window function preserve?",
+      "The input row granularity",
+      "Only one row per table",
+      "Only unique rows",
+      "Only non-null rows"
+    ]
+  ],
+  "react": [
+    [
+      "Which value should be stable across list reordering?",
+      "The item key",
+      "The array index",
+      "The current timestamp",
+      "A random number"
+    ],
+    [
+      "Which update safely depends on previous state?",
+      "A functional state updater",
+      "Direct mutation of props",
+      "Writing a module constant",
+      "Assigning to the state variable"
+    ],
+    [
+      "What belongs in effect cleanup?",
+      "Unsubscribing external listeners",
+      "Rendering an extra component",
+      "Changing a parent prop directly",
+      "Calling a hook conditionally"
+    ],
+    [
+      "Why lift state into a common parent?",
+      "To coordinate multiple children",
+      "To bypass rendering",
+      "To remove all events",
+      "To mutate children directly"
+    ],
+    [
+      "Which component can catch rendering errors in descendants?",
+      "An error boundary",
+      "A fragment",
+      "A memoized selector",
+      "A portal alone"
+    ]
+  ],
+  "docker": [
+    [
+      "What is an image?",
+      "A packaged filesystem and runtime configuration",
+      "A running process only",
+      "A persistent volume",
+      "A cluster scheduler"
+    ],
+    [
+      "What does a volume preserve?",
+      "Data outside the container writable layer",
+      "All host environment variables",
+      "The host kernel image",
+      "All container network traffic"
+    ],
+    [
+      "Why use a multi-stage build?",
+      "Keep build tooling out of the runtime image",
+      "Share secrets in layers",
+      "Disable caching",
+      "Avoid all dependencies"
+    ],
+    [
+      "Which instruction sets the working directory?",
+      "WORKDIR",
+      "EXPOSE",
+      "LABEL",
+      "USER"
+    ],
+    [
+      "Why pin a production base image by digest?",
+      "To select immutable content",
+      "To hide the registry",
+      "To guarantee no defects",
+      "To bypass architecture constraints"
+    ]
+  ],
+  "kubernetes": [
+    [
+      "What is the smallest deployable Kubernetes workload unit?",
+      "Pod",
+      "Cluster",
+      "Namespace",
+      "Service"
+    ],
+    [
+      "Which object maintains rollout history and replicas?",
+      "Deployment",
+      "Secret",
+      "Service",
+      "ConfigMap"
+    ],
+    [
+      "Which probe removes unhealthy endpoints from service traffic?",
+      "Readiness probe",
+      "Startup probe only",
+      "A label selector",
+      "CPU requests"
+    ],
+    [
+      "What do resource requests influence?",
+      "Pod scheduling",
+      "DNS names",
+      "Container checksums",
+      "Storage encryption"
+    ],
+    [
+      "What does a Service provide?",
+      "A stable way to reach selected pods",
+      "A compiled container binary",
+      "A replacement for all probes",
+      "A database schema"
+    ]
+  ],
+  "machine-learning": [
+    [
+      "What should a test set represent?",
+      "Unseen deployment-like examples",
+      "Repeated training rows",
+      "Only the easiest records",
+      "Hyperparameter choices"
+    ],
+    [
+      "Why split before fitting preprocessing?",
+      "To prevent validation leakage",
+      "To increase sample count",
+      "To remove all bias",
+      "To disable inference"
+    ],
+    [
+      "Which metric focuses on missed positives?",
+      "Recall",
+      "Precision alone",
+      "Mean absolute error",
+      "Adjusted R squared"
+    ],
+    [
+      "What does calibration compare?",
+      "Predicted probability with observed frequency",
+      "Layer count with parameter count",
+      "CPU load with memory",
+      "Label names with features"
+    ],
+    [
+      "When is a time-based split appropriate?",
+      "Predicting future events from past records",
+      "Sorting an unlabeled word list",
+      "Encoding a constant feature",
+      "Randomizing class names"
+    ]
+  ],
+  "rag": [
+    [
+      "What does the retriever select?",
+      "Relevant source passages",
+      "A final token probability only",
+      "GPU device drivers",
+      "Optimizer gradients"
+    ],
+    [
+      "What should a grounded answer cite?",
+      "A source that actually supports the claim",
+      "The longest document",
+      "Every indexed file",
+      "The model name"
+    ],
+    [
+      "Which metric tests whether a relevant passage is in the first k results?",
+      "Recall at k",
+      "Token throughput",
+      "Batch size",
+      "Learning rate"
+    ],
+    [
+      "What should happen when retrieved evidence is insufficient?",
+      "Signal insufficient evidence",
+      "Invent a plausible citation",
+      "Always return the first chunk",
+      "Increase confidence automatically"
+    ],
+    [
+      "Why use separate retrieval and generation evaluations?",
+      "To locate the source of failure",
+      "To remove the need for labels",
+      "To force deterministic language",
+      "To guarantee factuality"
+    ]
+  ]
+}

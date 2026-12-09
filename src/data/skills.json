@@ -1,0 +1,2717 @@
+[
+  {
+    "id": "html",
+    "name": "HTML",
+    "aliases": ["html5", "semantic html"],
+    "category": "Software",
+    "ladder": ["Semantic tags", "Forms and labels", "Landmark navigation"],
+    "task": "Mark up a conference agenda so keyboard and screen reader users can find each session.",
+    "why": "Document structure tells browsers and assistive technology what each part of a page means.",
+    "prerequisites": [],
+    "hours": 10
+  },
+  {
+    "id": "css",
+    "name": "CSS",
+    "aliases": ["css3", "cascading style sheets"],
+    "category": "Software",
+    "ladder": [
+      "Cascade and specificity",
+      "Grid and flex layouts",
+      "Container queries"
+    ],
+    "task": "Reflow a two-column article at 360px without hiding its navigation.",
+    "why": "The cascade translates a design into a layout that adapts to different screens and reading preferences.",
+    "prerequisites": ["html"],
+    "hours": 18
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "aliases": ["js", "ecmascript", "es6"],
+    "category": "Software",
+    "ladder": [
+      "Scope and values",
+      "Promises and modules",
+      "Event loop scheduling"
+    ],
+    "task": "Cancel an obsolete search request before it can overwrite newer results.",
+    "why": "Event ordering and asynchronous work determine whether a browser interface stays correct during interaction.",
+    "prerequisites": [],
+    "hours": 32
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "aliases": ["ts"],
+    "category": "Software",
+    "ladder": [
+      "Structural types",
+      "Discriminated unions",
+      "Mapped types and inference"
+    ],
+    "task": "Model a checkout as a union that rules out impossible payment states.",
+    "why": "Types give teams a way to detect broken contracts before a feature reaches users.",
+    "prerequisites": ["javascript"],
+    "hours": 22
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "aliases": ["reactjs", "react.js"],
+    "category": "Software",
+    "ladder": ["JSX and props", "State and effects", "Concurrent rendering"],
+    "task": "Render a filterable directory with stable keys and keyboard controls.",
+    "why": "React connects application state to reusable interface components.",
+    "prerequisites": ["javascript"],
+    "hours": 26
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "aliases": ["nextjs", "next js"],
+    "category": "Software",
+    "ladder": [
+      "File routing",
+      "Server and client components",
+      "Cache invalidation"
+    ],
+    "task": "Build an article route and explain which data can safely be cached.",
+    "why": "Next.js lets a team decide where routing, rendering and data fetching belong in a React application.",
+    "prerequisites": ["react"],
+    "hours": 22
+  },
+  {
+    "id": "vue",
+    "name": "Vue",
+    "aliases": ["vue.js", "vuejs"],
+    "category": "Software",
+    "ladder": [
+      "Templates and reactivity",
+      "Computed state",
+      "Composable design"
+    ],
+    "task": "Factor reusable pagination state out of two list components.",
+    "why": "Vue makes interface dependencies explicit through a reactive view model.",
+    "prerequisites": ["javascript"],
+    "hours": 22
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "aliases": ["angular framework"],
+    "category": "Software",
+    "ladder": [
+      "Components and templates",
+      "Dependency injection",
+      "Reactive forms"
+    ],
+    "task": "Build a typed order form with a cross-field validator.",
+    "why": "Angular organizes large client applications around dependency injection, templates and typed forms.",
+    "prerequisites": ["typescript"],
+    "hours": 22
+  },
+  {
+    "id": "web-accessibility",
+    "name": "Web accessibility",
+    "aliases": ["a11y", "wcag", "accessibility"],
+    "category": "Software",
+    "ladder": [
+      "Semantic names",
+      "Focus management",
+      "Assistive technology testing"
+    ],
+    "task": "Test a modal using only a keyboard and return focus to the opener.",
+    "why": "Accessible interaction design includes people using keyboards, magnification and assistive technology.",
+    "prerequisites": ["html"],
+    "hours": 14
+  },
+  {
+    "id": "web-performance",
+    "name": "Web performance",
+    "aliases": ["web vitals", "core web vitals"],
+    "category": "Software",
+    "ladder": ["Waterfall reading", "Rendering budgets", "Interaction latency"],
+    "task": "Compare input latency before and after moving a heavy transform off the main thread.",
+    "why": "Web performance work links the user's wait to a measurable network or rendering cost.",
+    "prerequisites": ["css"],
+    "hours": 22
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "aliases": ["version control", "git scm"],
+    "category": "Software",
+    "ladder": ["Commits and diffs", "Branch integration", "History diagnosis"],
+    "task": "Find the first change that broke a documented behavior using bisect.",
+    "why": "Version history supports collaboration, change review and reliable recovery.",
+    "prerequisites": [],
+    "hours": 8
+  },
+  {
+    "id": "http",
+    "name": "HTTP",
+    "aliases": ["https", "http/2"],
+    "category": "Software",
+    "ladder": [
+      "Requests and status codes",
+      "Cache validators",
+      "Connection reuse"
+    ],
+    "task": "Trace conditional requests from a browser to an origin and measure transferred bytes.",
+    "why": "Request and caching semantics affect every web client's correctness and response time.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "rest-apis",
+    "name": "REST APIs",
+    "aliases": ["rest", "restful", "rest api"],
+    "category": "Software",
+    "ladder": [
+      "Resources and verbs",
+      "Pagination and validation",
+      "Idempotency contracts"
+    ],
+    "task": "Document the retry semantics of a create-order endpoint.",
+    "why": "A resource-oriented contract lets independent clients evolve without guessing server behavior.",
+    "prerequisites": ["http"],
+    "hours": 22
+  },
+  {
+    "id": "graphql",
+    "name": "GraphQL",
+    "aliases": ["gql"],
+    "category": "Software",
+    "ladder": [
+      "Schemas and queries",
+      "Resolvers and pagination",
+      "Query cost controls"
+    ],
+    "task": "Add cursor pagination to a typed catalog query.",
+    "why": "A typed query schema allows clients to request only the fields needed for a view.",
+    "prerequisites": ["http"],
+    "hours": 22
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "aliases": ["nodejs", "node js"],
+    "category": "Software",
+    "ladder": [
+      "Modules and events",
+      "Streams and backpressure",
+      "Worker threads"
+    ],
+    "task": "Stream a large CSV while keeping memory use bounded.",
+    "why": "Event-driven I/O makes Node.js useful for services that handle concurrent streams.",
+    "prerequisites": ["javascript"],
+    "hours": 22
+  },
+  {
+    "id": "express",
+    "name": "Express",
+    "aliases": ["express.js", "expressjs"],
+    "category": "Software",
+    "ladder": ["Middleware order", "Route handling", "Error propagation"],
+    "task": "Return a consistent validation response for malformed form submissions.",
+    "why": "Middleware turns incoming requests into validated operations and consistent responses.",
+    "prerequisites": ["nodejs"],
+    "hours": 22
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "aliases": ["python3", "cpython"],
+    "category": "Software",
+    "ladder": [
+      "Collections and control flow",
+      "Iterators and context managers",
+      "Profiling and packaging"
+    ],
+    "task": "Stream a log one record at a time and test malformed input.",
+    "why": "Python is a common language for data exploration, model training and automation.",
+    "prerequisites": [],
+    "hours": 32
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "aliases": ["jdk", "jvm"],
+    "category": "Software",
+    "ladder": [
+      "Objects and collections",
+      "Generics and streams",
+      "Concurrency primitives"
+    ],
+    "task": "Implement a bounded task queue and document its shutdown behavior.",
+    "why": "Java combines a mature runtime with strong tooling for long-lived backend services.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "spring-boot",
+    "name": "Spring Boot",
+    "aliases": ["springboot", "spring framework"],
+    "category": "Software",
+    "ladder": [
+      "Controllers and beans",
+      "Transactions",
+      "Production diagnostics"
+    ],
+    "task": "Test a transactional transfer whose second write fails.",
+    "why": "Spring Boot packages application configuration and service conventions for production JVM workloads.",
+    "prerequisites": ["java"],
+    "hours": 22
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "aliases": ["golang"],
+    "category": "Software",
+    "ladder": [
+      "Slices and interfaces",
+      "Channels and contexts",
+      "Race diagnosis"
+    ],
+    "task": "Cancel concurrent workers when their parent request times out.",
+    "why": "Go pairs simple deployment with concurrency tools for network services.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "aliases": ["rustlang"],
+    "category": "Software",
+    "ladder": [
+      "Ownership and borrowing",
+      "Traits and lifetimes",
+      "Thread-safe sharing"
+    ],
+    "task": "Replace a copied buffer with a borrowed slice and test its boundaries.",
+    "why": "Ownership makes lifetime and thread-safety constraints visible during compilation.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "c",
+    "name": "C",
+    "aliases": ["c language", "iso c"],
+    "category": "Software",
+    "ladder": [
+      "Pointers and arrays",
+      "Storage duration",
+      "Defined integer behavior"
+    ],
+    "task": "Implement a bounded circular buffer and test wraparound.",
+    "why": "C provides direct control over memory layout and device interfaces.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "aliases": ["cpp", "cplusplus", "c plus plus"],
+    "category": "Software",
+    "ladder": ["Value semantics", "RAII and moves", "Template constraints"],
+    "task": "Wrap a resource handle with move-only ownership.",
+    "why": "C++ allows low-latency systems to manage resource ownership without a garbage collector.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "csharp",
+    "name": "C#",
+    "aliases": ["csharp", "c sharp"],
+    "category": "Software",
+    "ladder": [
+      "Types and properties",
+      "LINQ and async",
+      "Memory allocation profiling"
+    ],
+    "task": "Compare allocation counts for two string processing routines.",
+    "why": "C# supports strongly typed applications across services, games and desktop software.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin",
+    "aliases": ["kotlinlang"],
+    "category": "Software",
+    "ladder": ["Null safety", "Coroutines", "Structured concurrency"],
+    "task": "Cancel a screen-scoped coroutine when navigation leaves the screen.",
+    "why": "Kotlin combines null safety and coroutine cancellation for asynchronous mobile work.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "aliases": ["swift language"],
+    "category": "Software",
+    "ladder": ["Optionals and types", "Protocols", "Actor isolation"],
+    "task": "Isolate shared mutable state behind an actor in a task list.",
+    "why": "Swift uses types and concurrency isolation to build reliable applications for Apple platforms.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "aliases": ["dartlang"],
+    "category": "Software",
+    "ladder": ["Null safety", "Futures and streams", "Isolates"],
+    "task": "Move a CPU-bound parser to an isolate and measure frame timing.",
+    "why": "Dart's asynchronous runtime and type system underpin Flutter application logic.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "android",
+    "name": "Android",
+    "aliases": ["android sdk"],
+    "category": "Software",
+    "ladder": ["Activity lifecycle", "Jetpack Compose", "Background work"],
+    "task": "Restore a draft across device rotation and process recreation.",
+    "why": "Android lifecycle behavior affects whether user work survives interruptions.",
+    "prerequisites": ["kotlin"],
+    "hours": 22
+  },
+  {
+    "id": "ios",
+    "name": "iOS",
+    "aliases": ["ios development", "uikit", "swiftui"],
+    "category": "Software",
+    "ladder": [
+      "Views and state",
+      "Navigation and persistence",
+      "Instruments profiling"
+    ],
+    "task": "Keep a reading list accessible after the device goes offline.",
+    "why": "iOS applications must coordinate interface state, persistence and device resources.",
+    "prerequisites": ["swift"],
+    "hours": 22
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "aliases": ["flutter sdk"],
+    "category": "Software",
+    "ladder": ["Widget trees", "State and navigation", "Frame budget analysis"],
+    "task": "Build a reusable form widget that preserves state on screen resize.",
+    "why": "Flutter uses a shared widget model to deliver consistent interfaces across platforms.",
+    "prerequisites": ["dart"],
+    "hours": 22
+  },
+  {
+    "id": "react-native",
+    "name": "React Native",
+    "aliases": ["react-native", "rn development"],
+    "category": "Software",
+    "ladder": [
+      "Native components",
+      "Navigation and state",
+      "Native interoperability"
+    ],
+    "task": "Profile a long cross-platform contact list and reduce slow frames.",
+    "why": "React Native connects JavaScript application logic to platform-native behavior.",
+    "prerequisites": ["react"],
+    "hours": 22
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "aliases": ["unity3d"],
+    "category": "Software",
+    "ladder": [
+      "Scenes and prefabs",
+      "Physics and input",
+      "Asset and draw-call budgets"
+    ],
+    "task": "Build a replayable physics puzzle and profile a crowded scene.",
+    "why": "Unity brings scene composition, physics and scripting into a real-time production workflow.",
+    "prerequisites": ["csharp"],
+    "hours": 22
+  },
+  {
+    "id": "unreal-engine",
+    "name": "Unreal Engine",
+    "aliases": ["ue5", "unreal"],
+    "category": "Software",
+    "ladder": ["Actors and levels", "Blueprint logic", "Frame profiling"],
+    "task": "Instrument a level and identify its largest frame-time contributor.",
+    "why": "Unreal Engine ties interactive scene logic to the performance limits of real-time rendering.",
+    "prerequisites": ["cpp"],
+    "hours": 22
+  },
+  {
+    "id": "game-development",
+    "name": "Game development",
+    "aliases": ["game programming"],
+    "category": "Software",
+    "ladder": ["Game loops", "Collision response", "Frame pacing"],
+    "task": "Implement a fixed-step simulation that behaves consistently at two frame rates.",
+    "why": "Game loops separate simulation updates from drawing so controls remain responsive.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "computer-graphics",
+    "name": "Computer graphics",
+    "aliases": ["graphics programming"],
+    "category": "Software",
+    "ladder": ["Coordinate transforms", "Rasterization", "Shader stages"],
+    "task": "Draw a textured scene and document each transformation between spaces.",
+    "why": "Graphics pipelines transform geometric data into visible pixels under a frame budget.",
+    "prerequisites": ["game-development"],
+    "hours": 22
+  },
+  {
+    "id": "opengl",
+    "name": "OpenGL",
+    "aliases": ["opengl es"],
+    "category": "Software",
+    "ladder": ["Buffers and shaders", "Texture sampling", "GPU profiling"],
+    "task": "Render an indexed mesh and inspect overdraw.",
+    "why": "OpenGL exposes the buffer, shader and texture stages of a rendering pipeline.",
+    "prerequisites": ["cpp"],
+    "hours": 22
+  },
+  {
+    "id": "embedded-systems",
+    "name": "Embedded systems",
+    "aliases": ["embedded programming"],
+    "category": "Software",
+    "ladder": ["Registers and memory", "Interrupt timing", "Power budgets"],
+    "task": "Measure how a periodic sensor reading changes the energy budget.",
+    "why": "Embedded software operates within device-specific limits on memory, power and time.",
+    "prerequisites": ["c"],
+    "hours": 22
+  },
+  {
+    "id": "firmware",
+    "name": "Firmware",
+    "aliases": ["firmware development"],
+    "category": "Software",
+    "ladder": ["Device startup", "Peripheral drivers", "Update recovery"],
+    "task": "Design an update state machine that recovers after a power interruption.",
+    "why": "Firmware connects hardware capabilities to predictable device behavior.",
+    "prerequisites": ["embedded-systems"],
+    "hours": 22
+  },
+  {
+    "id": "rtos",
+    "name": "RTOS",
+    "aliases": ["real-time operating systems", "freertos"],
+    "category": "Software",
+    "ladder": [
+      "Tasks and priorities",
+      "Queues and scheduling",
+      "Priority inversion"
+    ],
+    "task": "Trace a missed deadline and evaluate a priority-inheritance mutex.",
+    "why": "A real-time operating system makes task scheduling and deadline tradeoffs explicit.",
+    "prerequisites": ["operating-systems"],
+    "hours": 22
+  },
+  {
+    "id": "operating-systems",
+    "name": "Operating systems",
+    "aliases": ["os concepts", "systems programming"],
+    "category": "Software",
+    "ladder": [
+      "Processes and threads",
+      "Virtual memory",
+      "Scheduling tradeoffs"
+    ],
+    "task": "Compare page-fault counts while changing a matrix traversal order.",
+    "why": "The operating system determines how a program accesses CPU time, memory and files.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "memory-management",
+    "name": "Memory management",
+    "aliases": ["memory allocation"],
+    "category": "Software",
+    "ladder": [
+      "Stack and heap",
+      "Allocation lifetimes",
+      "Fragmentation profiling"
+    ],
+    "task": "Track allocations in a long-running workload and find retained objects.",
+    "why": "Object lifetimes and allocation patterns shape a program's memory footprint.",
+    "prerequisites": ["c"],
+    "hours": 22
+  },
+  {
+    "id": "concurrency",
+    "name": "Concurrency",
+    "aliases": ["multithreading", "parallel programming"],
+    "category": "Software",
+    "ladder": ["Shared state", "Synchronization", "Liveness and contention"],
+    "task": "Add a bounded producer-consumer queue and measure contention.",
+    "why": "Concurrent work improves throughput only when coordination preserves correctness.",
+    "prerequisites": ["operating-systems"],
+    "hours": 22
+  },
+  {
+    "id": "data-structures",
+    "name": "Data structures",
+    "aliases": ["dsa", "data structures and algorithms"],
+    "category": "Software",
+    "ladder": ["Arrays and maps", "Trees and graphs", "Amortized bounds"],
+    "task": "Choose a structure for a prefix index and benchmark its lookup cost.",
+    "why": "The representation of data determines the cost of common reads and updates.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "algorithms",
+    "name": "Algorithms",
+    "aliases": ["algorithm design"],
+    "category": "Software",
+    "ladder": ["Sorting and search", "Graph traversal", "Dynamic programming"],
+    "task": "Compare shortest-path algorithms on weighted and unweighted graphs.",
+    "why": "Algorithm selection changes how time and memory use scale with input.",
+    "prerequisites": ["data-structures"],
+    "hours": 22
+  },
+  {
+    "id": "system-design",
+    "name": "System design",
+    "aliases": ["systems design", "software design"],
+    "category": "Software",
+    "ladder": [
+      "Interfaces and constraints",
+      "Capacity and partitioning",
+      "Failure isolation"
+    ],
+    "task": "Sketch a notification service and estimate its peak queue depth.",
+    "why": "System design translates service requirements into interfaces, storage and failure policies.",
+    "prerequisites": [],
+    "hours": 36
+  },
+  {
+    "id": "distributed-systems",
+    "name": "Distributed systems",
+    "aliases": ["distributed computing"],
+    "category": "Software",
+    "ladder": ["Clocks and ordering", "Replication", "Consistency models"],
+    "task": "Trace a stale read during a replica delay and specify a consistency guarantee.",
+    "why": "Replication and coordination determine what a client can observe during a partial failure.",
+    "prerequisites": ["system-design"],
+    "hours": 22
+  },
+  {
+    "id": "unit-testing",
+    "name": "Unit testing",
+    "aliases": ["unit tests", "tdd"],
+    "category": "Software",
+    "ladder": ["Assertions and fixtures", "Boundary cases", "Test isolation"],
+    "task": "Write a regression test for the first and last valid page of a listing.",
+    "why": "Small isolated tests make behavioral regressions quick to locate.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "integration-testing",
+    "name": "Integration testing",
+    "aliases": ["integration tests"],
+    "category": "Software",
+    "ladder": [
+      "Interface contracts",
+      "Fixture lifecycle",
+      "Dependency isolation"
+    ],
+    "task": "Verify a failed payment never produces a completed shipment.",
+    "why": "Integration tests reveal contract mismatches between independently working components.",
+    "prerequisites": ["unit-testing"],
+    "hours": 22
+  },
+  {
+    "id": "playwright",
+    "name": "Playwright",
+    "aliases": ["playwright testing"],
+    "category": "Software",
+    "ladder": [
+      "Accessible locators",
+      "Web-first assertions",
+      "Trace diagnosis"
+    ],
+    "task": "Test form submission with the network delayed and inspect the trace.",
+    "why": "Browser tests verify complete user flows against a real rendering engine.",
+    "prerequisites": ["javascript"],
+    "hours": 22
+  },
+  {
+    "id": "test-automation",
+    "name": "Test automation",
+    "aliases": ["automated testing", "sdet"],
+    "category": "Software",
+    "ladder": ["Test pyramid", "Deterministic fixtures", "Flakiness diagnosis"],
+    "task": "Replace a fixed sleep with a meaningful readiness condition.",
+    "why": "A reliable automated test suite gives a team fast feedback about release risk.",
+    "prerequisites": ["unit-testing"],
+    "hours": 22
+  },
+  {
+    "id": "api-documentation",
+    "name": "API documentation",
+    "aliases": ["openapi", "api docs"],
+    "category": "Software",
+    "ladder": [
+      "Endpoints and schemas",
+      "Runnable examples",
+      "Compatibility notes"
+    ],
+    "task": "Document a pagination change with an example request and response.",
+    "why": "API docs are the contract a client developer uses to integrate with a service.",
+    "prerequisites": ["technical-writing"],
+    "hours": 22
+  },
+  {
+    "id": "technical-writing",
+    "name": "Technical writing",
+    "aliases": ["docs as code", "documentation"],
+    "category": "Software",
+    "ladder": [
+      "Audience and intent",
+      "Task-oriented instructions",
+      "Usability testing"
+    ],
+    "task": "Rewrite a setup guide and test it with a first-time contributor.",
+    "why": "Good technical writing lets readers complete unfamiliar tasks independently.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "developer-relations",
+    "name": "Developer relations",
+    "aliases": ["devrel", "developer advocacy"],
+    "category": "Software",
+    "ladder": ["Audience discovery", "Demo design", "Feedback synthesis"],
+    "task": "Convert feedback from a workshop into a prioritized documentation issue.",
+    "why": "Developer advocates connect adoption problems with the maintainers who can resolve them.",
+    "prerequisites": ["technical-writing", "stakeholder-communication"],
+    "hours": 22
+  },
+  {
+    "id": "blockchain",
+    "name": "Blockchain",
+    "aliases": ["distributed ledgers", "web3"],
+    "category": "Software",
+    "ladder": [
+      "Blocks and hashes",
+      "Consensus assumptions",
+      "Transaction finality"
+    ],
+    "task": "Compare confirmation assumptions in two public protocol specifications.",
+    "why": "Ledger consensus determines which transaction history participants can agree on.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "solidity",
+    "name": "Solidity",
+    "aliases": ["solidity language"],
+    "category": "Software",
+    "ladder": [
+      "Contract storage",
+      "Events and interfaces",
+      "Invariant testing"
+    ],
+    "task": "Model an escrow state diagram and test permitted transitions.",
+    "why": "Solidity contracts encode state transitions with explicit authorization and value constraints.",
+    "prerequisites": ["blockchain"],
+    "hours": 22
+  },
+  {
+    "id": "webassembly",
+    "name": "WebAssembly",
+    "aliases": ["wasm"],
+    "category": "Software",
+    "ladder": ["Linear memory", "Host imports", "Boundary performance"],
+    "task": "Benchmark a numeric kernel in JavaScript and WebAssembly on identical input.",
+    "why": "WebAssembly can run portable binary modules inside a browser sandbox.",
+    "prerequisites": ["rust"],
+    "hours": 22
+  },
+  {
+    "id": "design-systems",
+    "name": "Design systems",
+    "aliases": ["component libraries"],
+    "category": "Software",
+    "ladder": [
+      "Tokens and variants",
+      "Accessible components",
+      "Migration strategy"
+    ],
+    "task": "Specify a focus treatment and verify it across every button variant.",
+    "why": "Shared component contracts keep product behavior consistent across teams.",
+    "prerequisites": ["css"],
+    "hours": 22
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "aliases": ["figma design"],
+    "category": "Software",
+    "ladder": [
+      "Frames and constraints",
+      "Component variants",
+      "Prototype testing"
+    ],
+    "task": "Prototype a settings flow and trace each state to a component variant.",
+    "why": "Interactive design files help teams test layout and navigation before implementation.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "bash",
+    "name": "Bash",
+    "aliases": ["shell scripting", "bash scripting"],
+    "category": "Software",
+    "ladder": ["Pipes and quoting", "Exit status", "Robust batch scripts"],
+    "task": "Write a log summary that preserves filenames containing spaces.",
+    "why": "Shell pipelines combine small tools into reproducible local workflows.",
+    "prerequisites": ["linux"],
+    "hours": 22
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "aliases": ["gnu/linux", "linux administration"],
+    "category": "Software",
+    "ladder": [
+      "Permissions and processes",
+      "Services and logs",
+      "Resource diagnosis"
+    ],
+    "task": "Explain a process slowdown with CPU, memory and I/O observations.",
+    "why": "Linux administration makes service behavior observable through processes, files and permissions.",
+    "prerequisites": ["operating-systems"],
+    "hours": 22
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "aliases": ["structured query language"],
+    "category": "Software",
+    "ladder": ["Joins and aggregation", "Window functions", "Execution plans"],
+    "task": "Find the most recent valid event per customer without double-counting ties.",
+    "why": "Relational queries turn stored records into reproducible answers.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "aliases": ["postgres", "psql"],
+    "category": "Software",
+    "ladder": [
+      "Tables and constraints",
+      "Indexes and plans",
+      "Transaction isolation"
+    ],
+    "task": "Run two concurrent updates and explain the resulting isolation behavior.",
+    "why": "PostgreSQL combines integrity constraints, transactions and query planning.",
+    "prerequisites": ["sql"],
+    "hours": 22
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "aliases": ["redis cache"],
+    "category": "Software",
+    "ladder": ["Keys and expiry", "Data types", "Eviction and durability"],
+    "task": "Compare cache hit rates under two eviction policies.",
+    "why": "An in-memory store can reduce repeated work when expiry and consistency are understood.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "aliases": ["mongo"],
+    "category": "Software",
+    "ladder": [
+      "Documents and indexes",
+      "Aggregation pipelines",
+      "Sharding choices"
+    ],
+    "task": "Design a document boundary for order history and justify its index.",
+    "why": "Document design affects how much data a service reads and updates together.",
+    "prerequisites": [],
+    "hours": 22
+  },
+  {
+    "id": "grpc",
+    "name": "gRPC",
+    "aliases": ["protocol buffers", "protobuf"],
+    "category": "Software",
+    "ladder": ["Service contracts", "Streaming calls", "Deadlines and retries"],
+    "task": "Add a deadline to a streamed request and test how the client handles cancellation.",
+    "why": "Typed RPC contracts make service-to-service calls and streaming behavior explicit.",
+    "prerequisites": ["http"],
+    "hours": 22
+  },
+  {
+    "id": "oauth",
+    "name": "OAuth",
+    "aliases": ["oauth2", "openid connect", "oidc"],
+    "category": "Software",
+    "ladder": ["Authorization grants", "Scoped access", "Token lifecycle"],
+    "task": "Diagram a consent flow and define how token revocation affects access.",
+    "why": "Delegated authorization separates a user's consent from application permissions.",
+    "prerequisites": ["http"],
+    "hours": 22
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "aliases": ["containers", "dockerfile"],
+    "category": "Cloud",
+    "ladder": [
+      "Images and layers",
+      "Container networking",
+      "Multi-stage builds"
+    ],
+    "task": "Reduce a container image while preserving its runtime dependencies.",
+    "why": "A container image packages a service with the runtime it needs.",
+    "prerequisites": ["linux"],
+    "hours": 18
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes",
+    "aliases": ["k8s", "kube"],
+    "category": "Cloud",
+    "ladder": ["Pods and deployments", "Service discovery", "Rollout recovery"],
+    "task": "Roll back a failed deployment and document its readiness conditions.",
+    "why": "Kubernetes reconciles deployed workloads against a desired state.",
+    "prerequisites": ["docker"],
+    "hours": 30
+  },
+  {
+    "id": "terraform",
+    "name": "Terraform",
+    "aliases": ["hcl", "terraform iac"],
+    "category": "Cloud",
+    "ladder": [
+      "Providers and resources",
+      "State and modules",
+      "Change planning"
+    ],
+    "task": "Read a plan and identify the resources a configuration change would replace.",
+    "why": "Terraform plans make changes to shared infrastructure reviewable before execution.",
+    "prerequisites": ["infrastructure-as-code"],
+    "hours": 18
+  },
+  {
+    "id": "infrastructure-as-code",
+    "name": "Infrastructure as code",
+    "aliases": ["iac"],
+    "category": "Cloud",
+    "ladder": ["Declarative resources", "Drift detection", "Reusable modules"],
+    "task": "Compare the desired and observed state of a tagged development environment.",
+    "why": "Infrastructure definitions make environments reproducible and drift visible.",
+    "prerequisites": [],
+    "hours": 18
+  },
+  {
+    "id": "cicd",
+    "name": "CI/CD",
+    "aliases": ["cicd", "continuous integration", "continuous delivery"],
+    "category": "Cloud",
+    "ladder": ["Build and test stages", "Artifact promotion", "Rollback gates"],
+    "task": "Design a release workflow that promotes the exact tested artifact.",
+    "why": "Delivery pipelines connect tested changes to repeatable releases.",
+    "prerequisites": ["git"],
+    "hours": 18
+  },
+  {
+    "id": "github-actions",
+    "name": "GitHub Actions",
+    "aliases": ["gh actions"],
+    "category": "Cloud",
+    "ladder": ["Workflow triggers", "Jobs and artifacts", "Scoped permissions"],
+    "task": "Share a build artifact between test and release jobs.",
+    "why": "GitHub Actions turns repository events into repeatable checks and build jobs.",
+    "prerequisites": ["git", "cicd"],
+    "hours": 18
+  },
+  {
+    "id": "aws",
+    "name": "AWS",
+    "aliases": ["amazon web services"],
+    "category": "Cloud",
+    "ladder": [
+      "Regions and identity",
+      "Compute and storage",
+      "Resilient architecture"
+    ],
+    "task": "Design a two-zone service and trace recovery from a zone outage.",
+    "why": "AWS service boundaries affect availability, access and spending.",
+    "prerequisites": [],
+    "hours": 18
+  },
+  {
+    "id": "azure",
+    "name": "Azure",
+    "aliases": ["microsoft azure"],
+    "category": "Cloud",
+    "ladder": [
+      "Subscriptions and groups",
+      "Managed identity",
+      "Availability zones"
+    ],
+    "task": "Plan identity and network boundaries for a multi-team subscription.",
+    "why": "Azure organizes cloud resources around identity, subscriptions and policies.",
+    "prerequisites": [],
+    "hours": 18
+  },
+  {
+    "id": "google-cloud",
+    "name": "Google Cloud",
+    "aliases": ["gcp", "google cloud platform"],
+    "category": "Cloud",
+    "ladder": ["Projects and IAM", "Managed compute", "Organization policies"],
+    "task": "Budget a scheduled workload and document its least-privilege access.",
+    "why": "Google Cloud projects provide boundaries for billing, permissions and services.",
+    "prerequisites": [],
+    "hours": 18
+  },
+  {
+    "id": "networking",
+    "name": "Networking",
+    "aliases": ["computer networks", "tcp/ip"],
+    "category": "Cloud",
+    "ladder": ["IP addressing", "DNS and routing", "Latency diagnosis"],
+    "task": "Trace a slow request through DNS lookup, connection and response timing.",
+    "why": "Network behavior determines whether two services can communicate reliably.",
+    "prerequisites": [],
+    "hours": 18
+  },
+  {
+    "id": "load-balancing",
+    "name": "Load balancing",
+    "aliases": ["load balancers"],
+    "category": "Cloud",
+    "ladder": ["Health checks", "Routing algorithms", "Connection draining"],
+    "task": "Compare request distribution before and after adding a slow instance.",
+    "why": "Load balancing directs traffic around unavailable or overloaded instances.",
+    "prerequisites": ["networking"],
+    "hours": 18
+  },
+  {
+    "id": "observability",
+    "name": "Observability",
+    "aliases": ["telemetry", "distributed tracing"],
+    "category": "Cloud",
+    "ladder": ["Logs and metrics", "Trace correlation", "Cardinality budgets"],
+    "task": "Follow one failed request across two services using a trace ID.",
+    "why": "Telemetry lets operators explain failures that span multiple components.",
+    "prerequisites": [],
+    "hours": 18
+  },
+  {
+    "id": "prometheus",
+    "name": "Prometheus",
+    "aliases": ["promql"],
+    "category": "Cloud",
+    "ladder": ["Counters and gauges", "PromQL windows", "Alert evaluation"],
+    "task": "Write an error-rate alert that handles low-volume intervals.",
+    "why": "Prometheus stores time-series metrics for service monitoring and alerts.",
+    "prerequisites": ["observability"],
+    "hours": 18
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana",
+    "aliases": ["grafana dashboards"],
+    "category": "Cloud",
+    "ladder": ["Panel queries", "Dashboard variables", "Alert routing"],
+    "task": "Build a latency dashboard that distinguishes averages from tail behavior.",
+    "why": "Grafana links operational questions to shared visualizations and alert rules.",
+    "prerequisites": ["observability"],
+    "hours": 18
+  },
+  {
+    "id": "site-reliability-engineering",
+    "name": "Site reliability engineering",
+    "aliases": ["sre", "site reliability"],
+    "category": "Cloud",
+    "ladder": ["SLIs and SLOs", "Error budgets", "Toil reduction"],
+    "task": "Calculate the monthly error budget for a service and define a release policy.",
+    "why": "Reliability engineering gives teams a measurable basis for release decisions.",
+    "prerequisites": ["observability"],
+    "hours": 18
+  },
+  {
+    "id": "incident-response",
+    "name": "Incident response",
+    "aliases": ["incident management", "on-call"],
+    "category": "Cloud",
+    "ladder": [
+      "Triage and ownership",
+      "Communication cadence",
+      "Blameless review"
+    ],
+    "task": "Write a timeline from a service outage and assign a measurable follow-up.",
+    "why": "Incident coordination limits user impact and preserves the evidence needed for recovery.",
+    "prerequisites": [],
+    "hours": 18
+  },
+  {
+    "id": "cloud-architecture",
+    "name": "Cloud architecture",
+    "aliases": ["cloud design"],
+    "category": "Cloud",
+    "ladder": ["Network boundaries", "Managed services", "Disaster recovery"],
+    "task": "Compare two regional designs against a recovery-time target.",
+    "why": "Cloud architecture balances recovery goals, operating effort and cost.",
+    "prerequisites": ["networking"],
+    "hours": 18
+  },
+  {
+    "id": "cloud-economics",
+    "name": "Cloud economics",
+    "aliases": ["finops", "cloud cost management"],
+    "category": "Cloud",
+    "ladder": ["Cost allocation", "Unit economics", "Commitment planning"],
+    "task": "Attribute a shared compute bill to products and model an idle-capacity reduction.",
+    "why": "Unit costs reveal when growth is creating waste or improving efficiency.",
+    "prerequisites": ["cloud-architecture"],
+    "hours": 18
+  },
+  {
+    "id": "capacity-planning",
+    "name": "Capacity planning",
+    "aliases": ["resource planning"],
+    "category": "Cloud",
+    "ladder": ["Workload baselines", "Load testing", "Headroom planning"],
+    "task": "Estimate capacity for a peak day using observed request and memory rates.",
+    "why": "Capacity planning turns expected traffic into resource commitments.",
+    "prerequisites": ["system-design"],
+    "hours": 18
+  },
+  {
+    "id": "ansible",
+    "name": "Ansible",
+    "aliases": ["ansible playbooks"],
+    "category": "Cloud",
+    "ladder": ["Inventory and tasks", "Idempotent roles", "Rolling updates"],
+    "task": "Run a configuration twice and explain why the second run makes no changes.",
+    "why": "Ansible makes repeated configuration changes predictable across hosts.",
+    "prerequisites": ["linux"],
+    "hours": 18
+  },
+  {
+    "id": "helm",
+    "name": "Helm",
+    "aliases": ["helm charts"],
+    "category": "Cloud",
+    "ladder": ["Values and templates", "Release history", "Upgrade testing"],
+    "task": "Package a service with distinct staging and production values.",
+    "why": "Helm packages Kubernetes configuration into parameterized releases.",
+    "prerequisites": ["kubernetes"],
+    "hours": 18
+  },
+  {
+    "id": "argo-cd",
+    "name": "Argo CD",
+    "aliases": ["argocd", "gitops"],
+    "category": "Cloud",
+    "ladder": ["Desired state", "Sync policies", "Drift recovery"],
+    "task": "Detect a manual configuration change and restore the declared version.",
+    "why": "Argo CD exposes the difference between the declared and deployed application.",
+    "prerequisites": ["kubernetes"],
+    "hours": 18
+  },
+  {
+    "id": "serverless",
+    "name": "Serverless",
+    "aliases": ["lambda functions", "faas"],
+    "category": "Cloud",
+    "ladder": ["Event triggers", "Cold starts", "Concurrency limits"],
+    "task": "Estimate cost and tail latency for a bursty event handler.",
+    "why": "Event-driven compute trades infrastructure management for runtime and concurrency constraints.",
+    "prerequisites": ["aws"],
+    "hours": 18
+  },
+  {
+    "id": "message-queues",
+    "name": "Message queues",
+    "aliases": ["message brokers", "queueing"],
+    "category": "Cloud",
+    "ladder": ["Delivery semantics", "Consumer groups", "Dead-letter handling"],
+    "task": "Design retry rules that isolate a permanently invalid message.",
+    "why": "Queues decouple producers and consumers with explicit delivery guarantees.",
+    "prerequisites": [],
+    "hours": 18
+  },
+  {
+    "id": "kafka",
+    "name": "Kafka",
+    "aliases": ["apache kafka"],
+    "category": "Cloud",
+    "ladder": [
+      "Topics and partitions",
+      "Consumer offsets",
+      "Stream delivery guarantees"
+    ],
+    "task": "Handle a consumer restart while keeping duplicate processing visible.",
+    "why": "Kafka retains ordered records within partitions for replayable event processing.",
+    "prerequisites": ["distributed-systems", "message-queues"],
+    "hours": 18
+  },
+  {
+    "id": "aws-certification",
+    "name": "AWS certification",
+    "aliases": ["aws solutions architect certification", "saa-c03"],
+    "category": "Cloud",
+    "ladder": [
+      "Service selection",
+      "Well-Architected pillars",
+      "Scenario review"
+    ],
+    "task": "Justify two service choices against the Solutions Architect exam guide.",
+    "why": "Mapping architecture decisions to AWS objectives helps identify knowledge gaps before an exam.",
+    "prerequisites": ["aws"],
+    "hours": 18
+  },
+  {
+    "id": "azure-certification",
+    "name": "Azure certification",
+    "aliases": ["az-900", "azure fundamentals"],
+    "category": "Cloud",
+    "ladder": [
+      "Cloud models",
+      "Azure service families",
+      "Governance scenarios"
+    ],
+    "task": "Map an identity and billing scenario to the relevant exam objectives.",
+    "why": "Azure Fundamentals groups cloud concepts, Azure services and governance into a practical study outline.",
+    "prerequisites": ["azure"],
+    "hours": 18
+  },
+  {
+    "id": "google-cloud-certification",
+    "name": "Google Cloud certification",
+    "aliases": ["gcp certification", "associate cloud engineer"],
+    "category": "Cloud",
+    "ladder": ["Resource setup", "Operations", "Access management"],
+    "task": "Plan a deployment against the Associate Cloud Engineer exam guide.",
+    "why": "Associate Cloud Engineer objectives connect Google Cloud concepts to operational decisions.",
+    "prerequisites": ["google-cloud"],
+    "hours": 18
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics",
+    "aliases": ["statistical inference"],
+    "category": "Data",
+    "ladder": [
+      "Distributions and sampling",
+      "Confidence intervals",
+      "Model assumptions"
+    ],
+    "task": "Estimate an interval for a conversion rate and state its assumptions.",
+    "why": "Sampling uncertainty determines whether an observed effect supports a decision.",
+    "prerequisites": ["probability"],
+    "hours": 28
+  },
+  {
+    "id": "probability",
+    "name": "Probability",
+    "aliases": ["probability theory"],
+    "category": "Data",
+    "ladder": [
+      "Conditional probability",
+      "Random variables",
+      "Bayesian updates"
+    ],
+    "task": "Update a prior using a diagnostic result and explain the base-rate effect.",
+    "why": "Conditional probability helps quantify uncertainty when new evidence arrives.",
+    "prerequisites": [],
+    "hours": 20
+  },
+  {
+    "id": "linear-algebra",
+    "name": "Linear algebra",
+    "aliases": ["matrix algebra"],
+    "category": "Data",
+    "ladder": [
+      "Vectors and matrices",
+      "Projections",
+      "Singular value decomposition"
+    ],
+    "task": "Approximate a matrix at two ranks and compare reconstruction errors.",
+    "why": "Vector spaces and matrix operations underpin modern numeric computing.",
+    "prerequisites": [],
+    "hours": 20
+  },
+  {
+    "id": "data-cleaning",
+    "name": "Data cleaning",
+    "aliases": ["data wrangling"],
+    "category": "Data",
+    "ladder": ["Missing values", "Entity resolution", "Validation rules"],
+    "task": "Design validation rules for a customer table with duplicate identifiers.",
+    "why": "Unreconciled identifiers and missing values can invalidate downstream conclusions.",
+    "prerequisites": ["python"],
+    "hours": 20
+  },
+  {
+    "id": "pandas",
+    "name": "pandas",
+    "aliases": ["python pandas"],
+    "category": "Data",
+    "ladder": [
+      "Series and frames",
+      "Joins and grouping",
+      "Vectorized transforms"
+    ],
+    "task": "Join an events table without accidentally multiplying duplicate keys.",
+    "why": "pandas offers labeled operations for exploring and transforming tabular data.",
+    "prerequisites": ["python"],
+    "hours": 20
+  },
+  {
+    "id": "numpy",
+    "name": "NumPy",
+    "aliases": ["numpy arrays"],
+    "category": "Data",
+    "ladder": ["Array dimensions", "Broadcasting", "Memory layout"],
+    "task": "Replace a nested loop with broadcasting and compare its memory cost.",
+    "why": "NumPy represents homogeneous arrays efficiently for numerical computation.",
+    "prerequisites": ["python"],
+    "hours": 20
+  },
+  {
+    "id": "data-visualization",
+    "name": "Data visualization",
+    "aliases": ["data visualisation", "dataviz"],
+    "category": "Data",
+    "ladder": [
+      "Encoding and axes",
+      "Comparison design",
+      "Uncertainty displays"
+    ],
+    "task": "Show city-level trends without suppressing small-sample uncertainty.",
+    "why": "A chart's visual encoding shapes which comparisons a reader can make.",
+    "prerequisites": [],
+    "hours": 20
+  },
+  {
+    "id": "tableau",
+    "name": "Tableau",
+    "aliases": ["tableau desktop"],
+    "category": "Data",
+    "ladder": [
+      "Dimensions and measures",
+      "Calculated fields",
+      "Level-of-detail expressions"
+    ],
+    "task": "Compare store performance after correcting for different reporting periods.",
+    "why": "Tableau connects interactive analytical views to reusable business calculations.",
+    "prerequisites": ["data-visualization"],
+    "hours": 20
+  },
+  {
+    "id": "power-bi",
+    "name": "Power BI",
+    "aliases": ["powerbi", "ms power bi"],
+    "category": "Data",
+    "ladder": ["Semantic models", "DAX measures", "Filter context"],
+    "task": "Calculate a ratio that remains accurate under region filters.",
+    "why": "Power BI uses relationships and measures to keep report calculations consistent.",
+    "prerequisites": ["data-visualization"],
+    "hours": 20
+  },
+  {
+    "id": "excel",
+    "name": "Excel",
+    "aliases": ["microsoft excel", "spreadsheets"],
+    "category": "Data",
+    "ladder": ["Tables and formulas", "Pivot tables", "Query transformations"],
+    "task": "Reconcile two monthly extracts with a repeatable lookup.",
+    "why": "Spreadsheets let analysts inspect, reconcile and communicate business data quickly.",
+    "prerequisites": [],
+    "hours": 20
+  },
+  {
+    "id": "data-modeling",
+    "name": "Data modeling",
+    "aliases": ["data modelling"],
+    "category": "Data",
+    "ladder": ["Keys and grain", "Star schemas", "Slowly changing dimensions"],
+    "task": "Model product history so an old sale keeps its historical category.",
+    "why": "An explicit grain prevents duplication and ambiguity in analytics.",
+    "prerequisites": ["sql"],
+    "hours": 20
+  },
+  {
+    "id": "etl",
+    "name": "ETL",
+    "aliases": ["elt", "data pipelines"],
+    "category": "Data",
+    "ladder": [
+      "Ingestion and transforms",
+      "Incremental loads",
+      "Recovery and backfill"
+    ],
+    "task": "Backfill an event pipeline without duplicating existing rows.",
+    "why": "Repeatable pipelines move operational data into forms suitable for analysis.",
+    "prerequisites": ["python"],
+    "hours": 20
+  },
+  {
+    "id": "airflow",
+    "name": "Airflow",
+    "aliases": ["apache airflow"],
+    "category": "Data",
+    "ladder": [
+      "DAG dependencies",
+      "Schedules and retries",
+      "Idempotent backfills"
+    ],
+    "task": "Schedule daily partitions that can safely rerun after a partial failure.",
+    "why": "Airflow tracks dependencies, retries and scheduled work across data jobs.",
+    "prerequisites": ["etl"],
+    "hours": 20
+  },
+  {
+    "id": "spark",
+    "name": "Spark",
+    "aliases": ["pyspark", "apache spark"],
+    "category": "Data",
+    "ladder": ["DataFrames", "Partitioning and shuffles", "Skew diagnosis"],
+    "task": "Identify a skewed join using task duration and partition sizes.",
+    "why": "Spark distributes tabular transformations when a single machine is insufficient.",
+    "prerequisites": ["etl"],
+    "hours": 20
+  },
+  {
+    "id": "dbt",
+    "name": "dbt",
+    "aliases": ["data build tool"],
+    "category": "Data",
+    "ladder": [
+      "Models and sources",
+      "Tests and lineage",
+      "Incremental strategies"
+    ],
+    "task": "Create a tested revenue model with an explicit grain.",
+    "why": "dbt turns warehouse transformations into versioned models with lineage and tests.",
+    "prerequisites": ["sql"],
+    "hours": 20
+  },
+  {
+    "id": "snowflake",
+    "name": "Snowflake",
+    "aliases": ["snowflake warehouse"],
+    "category": "Data",
+    "ladder": ["Virtual warehouses", "Micro-partitions", "Cost governance"],
+    "task": "Compare partition pruning across two query predicates.",
+    "why": "Snowflake separates compute from storage for independent analytical workloads.",
+    "prerequisites": ["sql"],
+    "hours": 20
+  },
+  {
+    "id": "bigquery",
+    "name": "BigQuery",
+    "aliases": ["google bigquery"],
+    "category": "Data",
+    "ladder": ["Datasets and jobs", "Partitioned tables", "Cost-aware queries"],
+    "task": "Estimate scanned bytes before and after partition filtering.",
+    "why": "BigQuery exposes storage layout and query choices as measurable scan costs.",
+    "prerequisites": ["sql"],
+    "hours": 20
+  },
+  {
+    "id": "data-warehousing",
+    "name": "Data warehousing",
+    "aliases": ["warehouse design"],
+    "category": "Data",
+    "ladder": ["Facts and dimensions", "Storage layout", "Workload isolation"],
+    "task": "Separate analytical queries from operational writes and measure freshness.",
+    "why": "A warehouse provides stable historical data for cross-team reporting.",
+    "prerequisites": ["sql"],
+    "hours": 20
+  },
+  {
+    "id": "data-quality",
+    "name": "Data quality",
+    "aliases": ["data validation", "data testing"],
+    "category": "Data",
+    "ladder": [
+      "Schema checks",
+      "Freshness and completeness",
+      "Quality monitoring"
+    ],
+    "task": "Flag late data while distinguishing an empty partition from a failed load.",
+    "why": "Quality checks detect stale, incomplete or inconsistent inputs before they reach decisions.",
+    "prerequisites": ["data-cleaning"],
+    "hours": 20
+  },
+  {
+    "id": "experiment-design",
+    "name": "Experiment design",
+    "aliases": ["a/b testing", "ab testing"],
+    "category": "Data",
+    "ladder": [
+      "Hypotheses and metrics",
+      "Randomization",
+      "Power and guardrails"
+    ],
+    "task": "Specify a primary metric and stopping rule before running a product test.",
+    "why": "Experiments distinguish a product change's effect from ordinary variation.",
+    "prerequisites": ["statistics"],
+    "hours": 20
+  },
+  {
+    "id": "time-series",
+    "name": "Time series",
+    "aliases": ["time-series forecasting", "forecasting"],
+    "category": "Data",
+    "ladder": [
+      "Trend and seasonality",
+      "Rolling validation",
+      "Forecast intervals"
+    ],
+    "task": "Evaluate a seasonal-naive baseline with a chronological holdout.",
+    "why": "Chronological evaluation reveals whether a forecast generalizes into the future.",
+    "prerequisites": ["statistics"],
+    "hours": 20
+  },
+  {
+    "id": "database-administration",
+    "name": "Database administration",
+    "aliases": ["dba", "database operations"],
+    "category": "Data",
+    "ladder": [
+      "Backups and roles",
+      "Replication health",
+      "Point-in-time recovery"
+    ],
+    "task": "Restore a sample database to just before a mistaken update.",
+    "why": "A database administrator makes availability, restoration and access controls operational.",
+    "prerequisites": ["sql"],
+    "hours": 20
+  },
+  {
+    "id": "query-optimization",
+    "name": "Query optimization",
+    "aliases": ["sql tuning", "query tuning"],
+    "category": "Data",
+    "ladder": ["Execution plans", "Selectivity estimates", "Index tradeoffs"],
+    "task": "Compare actual and estimated row counts on a slow query plan.",
+    "why": "Reading execution plans connects query latency to concrete database work.",
+    "prerequisites": ["sql"],
+    "hours": 20
+  },
+  {
+    "id": "dimensional-modeling",
+    "name": "Dimensional modeling",
+    "aliases": ["kimball", "dimensional modelling"],
+    "category": "Data",
+    "ladder": ["Fact grain", "Conformed dimensions", "Snapshot facts"],
+    "task": "Explain how a weekly inventory snapshot differs from a sales transaction.",
+    "why": "Dimension and fact design keep business metric calculations consistent.",
+    "prerequisites": ["data-modeling"],
+    "hours": 20
+  },
+  {
+    "id": "business-intelligence",
+    "name": "Business intelligence",
+    "aliases": ["bi", "reporting"],
+    "category": "Data",
+    "ladder": [
+      "Stakeholder metrics",
+      "Metric definitions",
+      "Self-service reporting"
+    ],
+    "task": "Reconcile two dashboards that disagree on the definition of active users.",
+    "why": "Business intelligence turns operational questions into maintained reporting definitions.",
+    "prerequisites": ["data-visualization"],
+    "hours": 20
+  },
+  {
+    "id": "feature-engineering",
+    "name": "Feature engineering",
+    "aliases": ["feature extraction"],
+    "category": "Data",
+    "ladder": ["Encoding and scaling", "Leakage controls", "Feature pipelines"],
+    "task": "Construct a historical feature using only data available at prediction time.",
+    "why": "A useful feature reflects what the system will know when it makes a prediction.",
+    "prerequisites": ["statistics"],
+    "hours": 20
+  },
+  {
+    "id": "data-governance",
+    "name": "Data governance",
+    "aliases": ["data stewardship"],
+    "category": "Data",
+    "ladder": ["Ownership and classification", "Lineage", "Retention controls"],
+    "task": "Trace a sensitive field from source through a report and assign an owner.",
+    "why": "Governance assigns responsibility for data use, quality and retention.",
+    "prerequisites": [],
+    "hours": 20
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "aliases": ["r language", "rstats"],
+    "category": "Data",
+    "ladder": [
+      "Vectors and frames",
+      "Statistical models",
+      "Reproducible analysis"
+    ],
+    "task": "Publish a reproducible regression analysis with residual diagnostics.",
+    "why": "R brings statistical modeling and reproducible analysis into a common environment.",
+    "prerequisites": [],
+    "hours": 20
+  },
+  {
+    "id": "machine-learning",
+    "name": "Machine learning",
+    "aliases": ["ml", "supervised learning"],
+    "category": "AI/ML",
+    "ladder": ["Train and test splits", "Model selection", "Error analysis"],
+    "task": "Compare a simple baseline with a learned model on an untouched test set.",
+    "why": "Learning from examples requires separating model fitting from honest evaluation.",
+    "prerequisites": ["statistics"],
+    "hours": 44
+  },
+  {
+    "id": "scikit-learn",
+    "name": "scikit-learn",
+    "aliases": ["sklearn", "scikit learn"],
+    "category": "AI/ML",
+    "ladder": [
+      "Estimators and pipelines",
+      "Cross-validation",
+      "Hyperparameter search"
+    ],
+    "task": "Prevent leakage by fitting transforms inside each training fold.",
+    "why": "A scikit-learn pipeline keeps preprocessing and model fitting consistent across evaluation folds.",
+    "prerequisites": ["python", "machine-learning"],
+    "hours": 26
+  },
+  {
+    "id": "deep-learning",
+    "name": "Deep learning",
+    "aliases": ["neural networks"],
+    "category": "AI/ML",
+    "ladder": ["Layers and losses", "Backpropagation", "Regularization"],
+    "task": "Overfit a tiny batch to check that the training loop can learn.",
+    "why": "Neural networks learn layered representations through optimization.",
+    "prerequisites": ["machine-learning"],
+    "hours": 42
+  },
+  {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "aliases": ["torch"],
+    "category": "AI/ML",
+    "ladder": [
+      "Tensors and autograd",
+      "Training loops",
+      "Distributed training"
+    ],
+    "task": "Audit a training step for stale gradients and verify a decreasing loss.",
+    "why": "PyTorch pairs tensor operations with automatic differentiation for model development.",
+    "prerequisites": ["python", "deep-learning"],
+    "hours": 26
+  },
+  {
+    "id": "tensorflow",
+    "name": "TensorFlow",
+    "aliases": ["tf", "keras"],
+    "category": "AI/ML",
+    "ladder": ["Tensor operations", "Keras models", "Serving signatures"],
+    "task": "Export a model and compare its predictions with the training environment.",
+    "why": "TensorFlow supports constructing, training and exporting models with explicit input signatures.",
+    "prerequisites": ["python", "deep-learning"],
+    "hours": 26
+  },
+  {
+    "id": "natural-language-processing",
+    "name": "Natural language processing",
+    "aliases": ["nlp", "computational linguistics"],
+    "category": "AI/ML",
+    "ladder": ["Tokenization", "Text representations", "Task evaluation"],
+    "task": "Measure classification errors by document length and language variety.",
+    "why": "Text processing depends on representing linguistic structure in a form a model can use.",
+    "prerequisites": [],
+    "hours": 26
+  },
+  {
+    "id": "computer-vision",
+    "name": "Computer vision",
+    "aliases": ["cv", "vision models"],
+    "category": "AI/ML",
+    "ladder": [
+      "Image tensors",
+      "Convolution and augmentation",
+      "Detection metrics"
+    ],
+    "task": "Evaluate object detection on small and partially occluded objects.",
+    "why": "Vision systems must interpret spatial information under lighting, scale and viewpoint changes.",
+    "prerequisites": ["deep-learning"],
+    "hours": 26
+  },
+  {
+    "id": "transformers",
+    "name": "Transformers",
+    "aliases": ["transformer models", "self-attention"],
+    "category": "AI/ML",
+    "ladder": [
+      "Attention and masks",
+      "Positional signals",
+      "Context and scaling"
+    ],
+    "task": "Visualize a causal mask and explain which tokens may exchange information.",
+    "why": "Attention lets a model combine contextual information from multiple sequence positions.",
+    "prerequisites": ["deep-learning"],
+    "hours": 26
+  },
+  {
+    "id": "large-language-models",
+    "name": "Large language models",
+    "aliases": ["llm", "llms", "foundation models"],
+    "category": "AI/ML",
+    "ladder": ["Token prediction", "Decoding controls", "Inference tradeoffs"],
+    "task": "Compare outputs at two decoding settings against a fixed evaluation rubric.",
+    "why": "Language model behavior depends on training data, context, decoding and inference constraints.",
+    "prerequisites": ["transformers"],
+    "hours": 26
+  },
+  {
+    "id": "prompt-engineering",
+    "name": "Prompt engineering",
+    "aliases": ["prompting", "prompt design"],
+    "category": "AI/ML",
+    "ladder": ["Task constraints", "Few-shot examples", "Prompt evaluation"],
+    "task": "Test two prompt versions on the same held-out examples and score failures.",
+    "why": "Prompt design turns an intended task into instructions with measurable success criteria.",
+    "prerequisites": ["large-language-models"],
+    "hours": 26
+  },
+  {
+    "id": "rag",
+    "name": "RAG",
+    "aliases": [
+      "retrieval augmented generation",
+      "retrieval-augmented generation"
+    ],
+    "category": "AI/ML",
+    "ladder": [
+      "Chunking and retrieval",
+      "Grounded generation",
+      "Citation evaluation"
+    ],
+    "task": "Trace a wrong answer to retrieval, context selection or generation.",
+    "why": "Retrieval brings source material into generation so answers can cite external evidence.",
+    "prerequisites": ["information-retrieval", "large-language-models"],
+    "hours": 24
+  },
+  {
+    "id": "vector-databases",
+    "name": "Vector databases",
+    "aliases": ["vector db", "vector database", "vector dbs"],
+    "category": "AI/ML",
+    "ladder": [
+      "Embeddings and similarity",
+      "Approximate neighbors",
+      "Metadata filters"
+    ],
+    "task": "Compare retrieval recall with and without a metadata filter.",
+    "why": "A vector index trades search cost against retrieval accuracy at scale.",
+    "prerequisites": ["embeddings"],
+    "hours": 26
+  },
+  {
+    "id": "embeddings",
+    "name": "Embeddings",
+    "aliases": ["vector embeddings"],
+    "category": "AI/ML",
+    "ladder": [
+      "Vector representations",
+      "Similarity metrics",
+      "Neighborhood evaluation"
+    ],
+    "task": "Inspect nearest neighbors before and after normalizing vectors.",
+    "why": "Embeddings represent items numerically so related items can be compared.",
+    "prerequisites": ["linear-algebra"],
+    "hours": 26
+  },
+  {
+    "id": "ai-agents",
+    "name": "AI agents",
+    "aliases": ["agentic ai", "tool calling", "agents"],
+    "category": "AI/ML",
+    "ladder": ["Tool contracts", "State and routing", "Bounded execution"],
+    "task": "Build a read-only assistant with a step limit and observable tool decisions.",
+    "why": "An agent needs bounded state transitions and clear rules for tool use.",
+    "prerequisites": ["prompt-engineering"],
+    "hours": 26
+  },
+  {
+    "id": "model-context-protocol",
+    "name": "Model Context Protocol",
+    "aliases": ["mcp"],
+    "category": "AI/ML",
+    "ladder": [
+      "Clients and servers",
+      "Tools and resources",
+      "Consent boundaries"
+    ],
+    "task": "Design a read-only resource contract and document the user's consent boundary.",
+    "why": "MCP describes how clients discover and use capabilities exposed by servers.",
+    "prerequisites": ["http"],
+    "hours": 26
+  },
+  {
+    "id": "lora",
+    "name": "LoRA",
+    "aliases": ["low rank adaptation", "low-rank adaptation"],
+    "category": "AI/ML",
+    "ladder": ["Low-rank updates", "Adapter training", "Rank selection"],
+    "task": "Compare adapter sizes at two ranks under the same validation budget.",
+    "why": "Low-rank adapters reduce the number of trainable parameters in model adaptation.",
+    "prerequisites": ["fine-tuning"],
+    "hours": 26
+  },
+  {
+    "id": "qlora",
+    "name": "QLoRA",
+    "aliases": ["quantized lora", "4-bit fine-tuning"],
+    "category": "AI/ML",
+    "ladder": [
+      "Quantized base weights",
+      "Adapter precision",
+      "Memory accounting"
+    ],
+    "task": "Estimate training memory for a frozen quantized base and trainable adapters.",
+    "why": "QLoRA combines a quantized frozen model with trainable adapters to reduce memory requirements.",
+    "prerequisites": ["lora"],
+    "hours": 26
+  },
+  {
+    "id": "fine-tuning",
+    "name": "Fine-tuning",
+    "aliases": ["finetuning", "fine tuning"],
+    "category": "AI/ML",
+    "ladder": [
+      "Dataset preparation",
+      "Supervised adaptation",
+      "Evaluation splits"
+    ],
+    "task": "Compare a tuned model with its baseline using samples excluded from training.",
+    "why": "Fine-tuning changes model behavior using examples of a target task.",
+    "prerequisites": ["large-language-models"],
+    "hours": 26
+  },
+  {
+    "id": "model-evaluation",
+    "name": "Model evaluation",
+    "aliases": ["evals", "ai evaluation", "llm evaluation"],
+    "category": "AI/ML",
+    "ladder": ["Evaluation sets", "Rubrics and metrics", "Regression analysis"],
+    "task": "Tag failures in a held-out set and report confidence intervals by category.",
+    "why": "Evaluation makes tradeoffs between candidate models visible on representative cases.",
+    "prerequisites": ["machine-learning"],
+    "hours": 26
+  },
+  {
+    "id": "langchain",
+    "name": "LangChain",
+    "aliases": ["langchain framework"],
+    "category": "AI/ML",
+    "ladder": ["Model interfaces", "Runnable composition", "Trace inspection"],
+    "task": "Trace a retrieval pipeline and inspect intermediate documents for a failed query.",
+    "why": "LangChain composes model calls, retrieval and tools into inspectable steps.",
+    "prerequisites": ["rag"],
+    "hours": 26
+  },
+  {
+    "id": "llamaindex",
+    "name": "LlamaIndex",
+    "aliases": ["llama index", "gpt index"],
+    "category": "AI/ML",
+    "ladder": ["Document nodes", "Indexes and retrieval", "Query evaluation"],
+    "task": "Compare two node splitters on a set of questions with known source passages.",
+    "why": "LlamaIndex organizes document ingestion and query workflows around retrievable nodes.",
+    "prerequisites": ["rag"],
+    "hours": 26
+  },
+  {
+    "id": "hugging-face",
+    "name": "Hugging Face",
+    "aliases": ["huggingface", "hf transformers"],
+    "category": "AI/ML",
+    "ladder": ["Tokenizers and models", "Datasets and tasks", "Model cards"],
+    "task": "Inspect a model card and reproduce one documented evaluation.",
+    "why": "Hugging Face tools connect model weights, tokenizers, datasets and evaluation records.",
+    "prerequisites": ["transformers"],
+    "hours": 26
+  },
+  {
+    "id": "mlops",
+    "name": "MLOps",
+    "aliases": ["machine learning operations"],
+    "category": "AI/ML",
+    "ladder": [
+      "Experiment tracking",
+      "Model registration",
+      "Monitored releases"
+    ],
+    "task": "Document a rollback policy for a model with deteriorating slice performance.",
+    "why": "MLOps connects reproducible experiments to monitored model releases.",
+    "prerequisites": ["machine-learning"],
+    "hours": 26
+  },
+  {
+    "id": "mlflow",
+    "name": "MLflow",
+    "aliases": ["ml flow"],
+    "category": "AI/ML",
+    "ladder": ["Run tracking", "Artifacts and models", "Registry promotion"],
+    "task": "Compare two registered runs with the same data snapshot.",
+    "why": "MLflow keeps run metadata and model artifacts connected to release decisions.",
+    "prerequisites": ["mlops"],
+    "hours": 26
+  },
+  {
+    "id": "model-monitoring",
+    "name": "Model monitoring",
+    "aliases": ["model drift", "data drift"],
+    "category": "AI/ML",
+    "ladder": ["Baseline distributions", "Drift signals", "Delayed labels"],
+    "task": "Distinguish feature drift from a change in label collection.",
+    "why": "Monitoring helps detect shifts between the model's training environment and real use.",
+    "prerequisites": ["machine-learning"],
+    "hours": 26
+  },
+  {
+    "id": "reinforcement-learning",
+    "name": "Reinforcement learning",
+    "aliases": ["rl", "reinforcement learning algorithms"],
+    "category": "AI/ML",
+    "ladder": ["States and rewards", "Value functions", "Policy evaluation"],
+    "task": "Compare two policies under identical seeds and report return variance.",
+    "why": "Reinforcement learning uses consequences over time to evaluate actions.",
+    "prerequisites": ["machine-learning"],
+    "hours": 26
+  },
+  {
+    "id": "robotics",
+    "name": "Robotics",
+    "aliases": ["robot programming"],
+    "category": "AI/ML",
+    "ladder": ["Coordinate frames", "Kinematics", "Closed-loop control"],
+    "task": "Plot a simulated arm trajectory and measure its final position error.",
+    "why": "Robotic behavior depends on how sensing, coordinate systems and control interact.",
+    "prerequisites": ["linear-algebra"],
+    "hours": 26
+  },
+  {
+    "id": "sensor-fusion",
+    "name": "Sensor fusion",
+    "aliases": ["perception", "kalman filters"],
+    "category": "AI/ML",
+    "ladder": ["Noisy measurements", "State estimation", "Sensor alignment"],
+    "task": "Fuse synthetic position readings and inspect residuals after a timestamp offset.",
+    "why": "Sensor fusion combines measurements while accounting for their uncertainty and timing.",
+    "prerequisites": ["robotics"],
+    "hours": 26
+  },
+  {
+    "id": "optimization",
+    "name": "Optimization",
+    "aliases": ["gradient descent", "mathematical optimization"],
+    "category": "AI/ML",
+    "ladder": [
+      "Objectives and gradients",
+      "Learning rates",
+      "Constrained optimization"
+    ],
+    "task": "Compare optimizer trajectories on an ill-conditioned quadratic.",
+    "why": "Optimization selects parameter updates that improve a measured objective.",
+    "prerequisites": ["linear-algebra"],
+    "hours": 26
+  },
+  {
+    "id": "responsible-ai",
+    "name": "Responsible AI",
+    "aliases": ["ai safety", "ai ethics", "trustworthy ai"],
+    "category": "AI/ML",
+    "ladder": [
+      "Risk context",
+      "Subgroup evaluation",
+      "Oversight and escalation"
+    ],
+    "task": "Write a risk register with affected users, mitigations and monitoring signals.",
+    "why": "Responsible AI brings affected users, oversight and failure costs into design decisions.",
+    "prerequisites": [],
+    "hours": 26
+  },
+  {
+    "id": "fairness-evaluation",
+    "name": "Fairness evaluation",
+    "aliases": ["algorithmic fairness", "bias evaluation"],
+    "category": "AI/ML",
+    "ladder": [
+      "Group metrics",
+      "Threshold tradeoffs",
+      "Intersectional error analysis"
+    ],
+    "task": "Compare false-positive rates across groups and document uncertainty.",
+    "why": "Aggregate model accuracy can conceal very different error rates across groups.",
+    "prerequisites": ["statistics"],
+    "hours": 26
+  },
+  {
+    "id": "explainability",
+    "name": "Explainability",
+    "aliases": ["xai", "interpretability"],
+    "category": "AI/ML",
+    "ladder": [
+      "Local explanations",
+      "Global importance",
+      "Faithfulness checks"
+    ],
+    "task": "Compare feature attribution with a controlled feature-removal experiment.",
+    "why": "Interpretability tools help investigate how model inputs influence outputs.",
+    "prerequisites": ["machine-learning"],
+    "hours": 26
+  },
+  {
+    "id": "recommendation-systems",
+    "name": "Recommendation systems",
+    "aliases": ["recommender systems", "recsys"],
+    "category": "AI/ML",
+    "ladder": ["Popularity baselines", "Ranking models", "Offline evaluation"],
+    "task": "Compare ranking quality for new and returning users with a time-based split.",
+    "why": "Ranking systems must balance relevance, position effects and cold-start behavior.",
+    "prerequisites": ["machine-learning"],
+    "hours": 26
+  },
+  {
+    "id": "information-retrieval",
+    "name": "Information retrieval",
+    "aliases": ["ir", "document retrieval"],
+    "category": "AI/ML",
+    "ladder": [
+      "Inverted indexes",
+      "Lexical and dense retrieval",
+      "Ranking metrics"
+    ],
+    "task": "Compare reciprocal rank for lexical and semantic search over the same corpus.",
+    "why": "A retrieval system must surface relevant items within a limited query budget.",
+    "prerequisites": [],
+    "hours": 26
+  },
+  {
+    "id": "multimodal-models",
+    "name": "Multimodal models",
+    "aliases": ["vision language models", "vlm"],
+    "category": "AI/ML",
+    "ladder": ["Modality encoders", "Alignment", "Cross-modal evaluation"],
+    "task": "Audit an image-text retrieval model on visually similar items.",
+    "why": "Multimodal models align signals from different input types.",
+    "prerequisites": ["transformers"],
+    "hours": 26
+  },
+  {
+    "id": "research-methods",
+    "name": "Research methods",
+    "aliases": ["scientific method", "research design"],
+    "category": "AI/ML",
+    "ladder": [
+      "Problem formulation",
+      "Controls and ablations",
+      "Reproducibility"
+    ],
+    "task": "Plan an ablation that isolates one change from a published baseline.",
+    "why": "Controlled comparisons separate the effect of an idea from incidental changes.",
+    "prerequisites": [],
+    "hours": 26
+  },
+  {
+    "id": "gpu-computing",
+    "name": "GPU computing",
+    "aliases": ["cuda", "gpgpu"],
+    "category": "AI/ML",
+    "ladder": ["Parallel kernels", "Memory transfers", "Occupancy profiling"],
+    "task": "Benchmark a tensor operation including host-to-device transfer time.",
+    "why": "GPU performance depends on parallel workload shape and data movement.",
+    "prerequisites": ["linear-algebra"],
+    "hours": 26
+  },
+  {
+    "id": "opencv",
+    "name": "OpenCV",
+    "aliases": ["cv2"],
+    "category": "AI/ML",
+    "ladder": ["Image operations", "Geometric transforms", "Feature matching"],
+    "task": "Align two images and visualize the mismatched feature correspondences.",
+    "why": "OpenCV provides practical operators for geometric and pixel-level image analysis.",
+    "prerequisites": ["computer-vision"],
+    "hours": 26
+  },
+  {
+    "id": "jax",
+    "name": "JAX",
+    "aliases": ["jax numpy"],
+    "category": "AI/ML",
+    "ladder": [
+      "Functional arrays",
+      "Automatic differentiation",
+      "Vectorization and compilation"
+    ],
+    "task": "Compare a vectorized gradient with a finite-difference check.",
+    "why": "JAX composes numerical code with differentiation, vectorization and compilation.",
+    "prerequisites": ["optimization"],
+    "hours": 26
+  },
+  {
+    "id": "model-serving",
+    "name": "Model serving",
+    "aliases": ["inference serving", "llm serving"],
+    "category": "AI/ML",
+    "ladder": [
+      "Batch inference",
+      "Request batching",
+      "Latency and cost targets"
+    ],
+    "task": "Benchmark a small model at two batch sizes using p95 latency.",
+    "why": "Serving design sets the latency, throughput and cost users experience at inference time.",
+    "prerequisites": ["mlops"],
+    "hours": 26
+  },
+  {
+    "id": "data-annotation",
+    "name": "Data annotation",
+    "aliases": ["labeling", "label quality"],
+    "category": "AI/ML",
+    "ladder": ["Label guidelines", "Inter-rater agreement", "Adjudication"],
+    "task": "Rewrite an ambiguous label rule using examples of annotator disagreement.",
+    "why": "Clear labeling rules shape the reliability of training data and evaluation.",
+    "prerequisites": [],
+    "hours": 26
+  },
+  {
+    "id": "ai-product-strategy",
+    "name": "AI product strategy",
+    "aliases": ["ai product management"],
+    "category": "AI/ML",
+    "ladder": [
+      "User outcomes",
+      "Feasibility and evaluation",
+      "Human oversight"
+    ],
+    "task": "Define when an automated suggestion must defer to a reviewer.",
+    "why": "AI product decisions connect uncertain model behavior to user needs and oversight.",
+    "prerequisites": ["model-evaluation", "product-management"],
+    "hours": 26
+  },
+  {
+    "id": "tensorflow-practice",
+    "name": "TensorFlow practice",
+    "aliases": ["tensorflow certification", "tensorflow developer certificate"],
+    "category": "AI/ML",
+    "ladder": [
+      "Official tutorials",
+      "Model-building exercises",
+      "Portfolio evidence"
+    ],
+    "task": "Reproduce a TensorFlow tutorial and document held-out results as portfolio evidence.",
+    "why": "A documented model exercise provides evidence of TensorFlow skills for a portfolio.",
+    "prerequisites": ["tensorflow"],
+    "hours": 26
+  },
+  {
+    "id": "security-fundamentals",
+    "name": "Security fundamentals",
+    "aliases": ["information security", "cybersecurity"],
+    "category": "Security",
+    "ladder": ["Assets and trust", "Control objectives", "Residual risk"],
+    "task": "Map a fictional service's data, owners and trust boundaries.",
+    "why": "Security decisions start with the assets, principals and boundaries a system depends on.",
+    "prerequisites": [],
+    "hours": 16
+  },
+  {
+    "id": "threat-modeling",
+    "name": "Threat modeling",
+    "aliases": ["threat modelling", "stride"],
+    "category": "Security",
+    "ladder": ["Data flows", "Trust boundaries", "Mitigation prioritization"],
+    "task": "Review a design diagram and assign a preventive control to each trust boundary.",
+    "why": "Reviewing a design early helps teams prioritize protections at trust boundaries.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "secure-coding",
+    "name": "Secure coding",
+    "aliases": ["application security", "appsec"],
+    "category": "Security",
+    "ladder": [
+      "Validation boundaries",
+      "Safe data handling",
+      "Defense in depth"
+    ],
+    "task": "Review a generated form handler and replace unsafe string concatenation with parameter binding.",
+    "why": "Safe handling of untrusted input prevents defects at application boundaries.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "identity-and-access-management",
+    "name": "Identity and access management",
+    "aliases": ["iam", "rbac", "least privilege"],
+    "category": "Security",
+    "ladder": ["Identities and roles", "Policy evaluation", "Access reviews"],
+    "task": "Review a sample permission matrix for unnecessary access and propose narrower roles.",
+    "why": "Access policies determine which identities can perform each sensitive operation.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "cloud-security",
+    "name": "Cloud security",
+    "aliases": ["cloud posture", "cspm"],
+    "category": "Security",
+    "ladder": [
+      "Shared responsibility",
+      "Identity boundaries",
+      "Configuration assurance"
+    ],
+    "task": "Audit a sample storage policy and document the expected access boundary.",
+    "why": "Cloud configuration determines how shared infrastructure enforces a team's intended boundaries.",
+    "prerequisites": ["identity-and-access-management"],
+    "hours": 16
+  },
+  {
+    "id": "security-monitoring",
+    "name": "Security monitoring",
+    "aliases": ["soc monitoring", "detection engineering"],
+    "category": "Security",
+    "ladder": ["Event context", "Alert quality", "Triage evidence"],
+    "task": "Classify synthetic authentication alerts and record why each needs review.",
+    "why": "Alert context helps analysts distinguish normal variation from activity requiring review.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "siem",
+    "name": "SIEM",
+    "aliases": ["security information and event management"],
+    "category": "Security",
+    "ladder": ["Log sources", "Event normalization", "Correlation quality"],
+    "task": "Build an alert summary from synthetic logs and document false positives.",
+    "why": "A SIEM helps investigators connect events across multiple logging systems.",
+    "prerequisites": ["security-monitoring"],
+    "hours": 16
+  },
+  {
+    "id": "digital-forensics",
+    "name": "Digital forensics",
+    "aliases": ["dfir", "forensic analysis"],
+    "category": "Security",
+    "ladder": [
+      "Evidence integrity",
+      "Timeline construction",
+      "Reporting uncertainty"
+    ],
+    "task": "Reconstruct a benign file-change timeline from supplied audit records.",
+    "why": "Forensic interpretation depends on preserved evidence and careful timeline reconstruction.",
+    "prerequisites": ["security-monitoring"],
+    "hours": 16
+  },
+  {
+    "id": "security-governance",
+    "name": "Security governance",
+    "aliases": ["grc", "governance risk and compliance"],
+    "category": "Security",
+    "ladder": ["Control ownership", "Risk registers", "Audit evidence"],
+    "task": "Associate a retention policy with its owner, evidence and review date.",
+    "why": "Governance turns policy intent into owned controls with reviewable evidence.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "risk-assessment",
+    "name": "Risk assessment",
+    "aliases": ["risk management", "security risk"],
+    "category": "Security",
+    "ladder": [
+      "Likelihood and impact",
+      "Control effectiveness",
+      "Residual risk review"
+    ],
+    "task": "Rank three business risks and state the assumptions behind each rating.",
+    "why": "Risk assessment links a technical concern to likelihood, impact and mitigation cost.",
+    "prerequisites": [],
+    "hours": 16
+  },
+  {
+    "id": "privacy-engineering",
+    "name": "Privacy engineering",
+    "aliases": ["privacy by design", "data minimization"],
+    "category": "Security",
+    "ladder": ["Data inventories", "Purpose limitation", "Retention design"],
+    "task": "Remove unnecessary personal fields from a signup schema.",
+    "why": "Privacy-aware systems limit collection and keep personal data use traceable.",
+    "prerequisites": ["data-governance"],
+    "hours": 16
+  },
+  {
+    "id": "cryptography",
+    "name": "Cryptography",
+    "aliases": ["applied cryptography"],
+    "category": "Security",
+    "ladder": ["Hashes and keys", "Authenticated encryption", "Key rotation"],
+    "task": "Compare integrity and confidentiality requirements for a backup archive.",
+    "why": "Cryptographic controls protect different properties depending on key handling and protocol design.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "security-assessment",
+    "name": "Security assessment",
+    "aliases": ["penetration testing", "pentesting", "pentest"],
+    "category": "Security",
+    "ladder": [
+      "Scope and consent",
+      "Control verification",
+      "Remediation reporting"
+    ],
+    "task": "Write a bounded assessment brief and verify a documented configuration fix against its acceptance criteria.",
+    "why": "A scoped assessment defines the controls under review and the evidence needed to verify a fix.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "vulnerability-management",
+    "name": "Vulnerability management",
+    "aliases": ["vulnerability triage", "cve management"],
+    "category": "Security",
+    "ladder": [
+      "Asset inventory",
+      "Patch prioritization",
+      "Remediation verification"
+    ],
+    "task": "Prioritize published dependency advisories using asset criticality and available fixes.",
+    "why": "Remediation planning connects published advisories to affected assets and available updates.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "software-supply-chain",
+    "name": "Software supply chain",
+    "aliases": ["sbom", "dependency security"],
+    "category": "Security",
+    "ladder": [
+      "Dependency inventory",
+      "Build provenance",
+      "Release verification"
+    ],
+    "task": "Compare two dependency manifests and explain the risk of an unmaintained package.",
+    "why": "Dependency inventories and provenance make release contents auditable.",
+    "prerequisites": ["git"],
+    "hours": 16
+  },
+  {
+    "id": "incident-forensics",
+    "name": "Incident forensics",
+    "aliases": ["incident investigation"],
+    "category": "Security",
+    "ladder": [
+      "Preservation and scope",
+      "Evidence correlation",
+      "Recovery validation"
+    ],
+    "task": "Summarize a supplied incident timeline with separate facts and hypotheses.",
+    "why": "Incident investigation separates observed events from assumptions during recovery.",
+    "prerequisites": ["digital-forensics"],
+    "hours": 16
+  },
+  {
+    "id": "network-security",
+    "name": "Network security",
+    "aliases": ["network segmentation"],
+    "category": "Security",
+    "ladder": ["Network boundaries", "Policy review", "Traffic visibility"],
+    "task": "Review a diagram and propose access rules between application and database tiers.",
+    "why": "Network policies can limit how data and identities move between service tiers.",
+    "prerequisites": ["networking"],
+    "hours": 16
+  },
+  {
+    "id": "security-reporting",
+    "name": "Security reporting",
+    "aliases": ["security audit reports"],
+    "category": "Security",
+    "ladder": ["Evidence citation", "Impact communication", "Retest criteria"],
+    "task": "Turn a published configuration warning into a remediation ticket with acceptance criteria.",
+    "why": "Precise reporting turns a finding into a change a system owner can verify.",
+    "prerequisites": ["security-assessment"],
+    "hours": 16
+  },
+  {
+    "id": "secure-design-review",
+    "name": "Secure design review",
+    "aliases": ["architecture security review"],
+    "category": "Security",
+    "ladder": ["Design assumptions", "Misuse cases", "Control validation"],
+    "task": "Review a password-reset design for expiry, rate limiting and audit coverage.",
+    "why": "Design reviews surface security assumptions while the architecture can still change.",
+    "prerequisites": ["threat-modeling"],
+    "hours": 16
+  },
+  {
+    "id": "data-protection",
+    "name": "Data protection",
+    "aliases": ["data loss prevention", "dlp"],
+    "category": "Security",
+    "ladder": [
+      "Classification",
+      "Storage protection",
+      "Retention verification"
+    ],
+    "task": "Document who can read each category in a fictional payroll dataset.",
+    "why": "Data protection controls follow the sensitivity and lifecycle of each record type.",
+    "prerequisites": ["security-fundamentals"],
+    "hours": 16
+  },
+  {
+    "id": "business-continuity",
+    "name": "Business continuity",
+    "aliases": ["disaster recovery", "bcp"],
+    "category": "Security",
+    "ladder": ["Impact analysis", "Recovery objectives", "Restore exercises"],
+    "task": "Draft a recovery exercise and specify how success will be measured.",
+    "why": "Business continuity planning turns disruption scenarios into tested recovery commitments.",
+    "prerequisites": ["incident-response"],
+    "hours": 16
+  },
+  {
+    "id": "product-management",
+    "name": "Product management",
+    "aliases": ["technical product management", "product strategy"],
+    "category": "Other CS",
+    "ladder": ["Problem discovery", "Prioritization", "Outcome measurement"],
+    "task": "Choose a success measure and a guardrail for a developer onboarding change.",
+    "why": "Product management translates a user problem into a measurable delivery decision.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "stakeholder-communication",
+    "name": "Stakeholder communication",
+    "aliases": ["stakeholder management"],
+    "category": "Other CS",
+    "ladder": ["Audience mapping", "Decision records", "Escalation paths"],
+    "task": "Write two versions of a release decision for engineering and customer support.",
+    "why": "Stakeholder communication makes decisions and ownership clear across disciplines.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "engineering-leadership",
+    "name": "Engineering leadership",
+    "aliases": ["engineering management"],
+    "category": "Other CS",
+    "ladder": ["Team goals", "Delegation", "Feedback systems"],
+    "task": "Write a team goal with an explicit owner, leading indicator and review date.",
+    "why": "Engineering leaders improve the conditions in which a team can deliver reliable work.",
+    "prerequisites": ["stakeholder-communication"],
+    "hours": 14
+  },
+  {
+    "id": "agile-delivery",
+    "name": "Agile delivery",
+    "aliases": ["scrum", "kanban"],
+    "category": "Other CS",
+    "ladder": ["Work slicing", "Flow metrics", "Retrospective experiments"],
+    "task": "Use cycle-time observations to propose one testable workflow change.",
+    "why": "Small batches and visible flow help teams test changes to their delivery process.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "architecture-decisions",
+    "name": "Architecture decisions",
+    "aliases": ["adr", "architecture decision records"],
+    "category": "Other CS",
+    "ladder": [
+      "Constraints and options",
+      "Tradeoff analysis",
+      "Decision lifecycle"
+    ],
+    "task": "Write an ADR that records a rejected option and its revisit condition.",
+    "why": "A decision record preserves why a design was chosen and when to revisit it.",
+    "prerequisites": ["system-design"],
+    "hours": 14
+  },
+  {
+    "id": "mentoring",
+    "name": "Mentoring",
+    "aliases": ["coaching", "technical mentorship"],
+    "category": "Other CS",
+    "ladder": ["Learning goals", "Feedback loops", "Deliberate practice"],
+    "task": "Plan a code-review exercise with a specific observation and follow-up.",
+    "why": "Mentoring makes skill development observable through practice and specific feedback.",
+    "prerequisites": ["stakeholder-communication"],
+    "hours": 14
+  },
+  {
+    "id": "user-research",
+    "name": "User research",
+    "aliases": ["ux research", "discovery interviews"],
+    "category": "Other CS",
+    "ladder": ["Interview design", "Evidence synthesis", "Assumption testing"],
+    "task": "Turn three interview observations into hypotheses and a validation plan.",
+    "why": "User research gives a team direct evidence about people's tasks and constraints.",
+    "prerequisites": ["human-computer-interaction"],
+    "hours": 14
+  },
+  {
+    "id": "product-analytics",
+    "name": "Product analytics",
+    "aliases": ["funnel analysis", "cohort analysis"],
+    "category": "Other CS",
+    "ladder": ["Event definitions", "Cohort retention", "Causal limits"],
+    "task": "Compare activation cohorts while documenting a possible confounder.",
+    "why": "Product analytics links user behavior to explicit metric definitions.",
+    "prerequisites": ["statistics"],
+    "hours": 14
+  },
+  {
+    "id": "augmented-reality",
+    "name": "Augmented reality",
+    "aliases": ["ar development", "arkit", "arcore"],
+    "category": "Other CS",
+    "ladder": ["Anchors and tracking", "Scene placement", "Occlusion handling"],
+    "task": "Keep a virtual object anchored to a surface after the camera moves.",
+    "why": "AR experiences depend on placing digital content in a stable real-world coordinate frame.",
+    "prerequisites": ["human-computer-interaction"],
+    "hours": 14
+  },
+  {
+    "id": "virtual-reality",
+    "name": "Virtual reality",
+    "aliases": ["vr development", "webxr"],
+    "category": "Other CS",
+    "ladder": ["Tracking spaces", "Interaction patterns", "Motion comfort"],
+    "task": "Compare two locomotion controls using a documented comfort checklist.",
+    "why": "VR interactions need consistent tracking, predictable movement and comfortable frame timing.",
+    "prerequisites": ["human-computer-interaction"],
+    "hours": 14
+  },
+  {
+    "id": "internet-of-things",
+    "name": "Internet of Things",
+    "aliases": ["iot", "connected devices"],
+    "category": "Other CS",
+    "ladder": ["Device identity", "Telemetry pipelines", "Fleet maintenance"],
+    "task": "Design an offline buffer for a temperature sensor with intermittent connectivity.",
+    "why": "Connected devices must keep collecting and transmitting data across intermittent links.",
+    "prerequisites": ["electronics"],
+    "hours": 14
+  },
+  {
+    "id": "mqtt",
+    "name": "MQTT",
+    "aliases": ["mqtt broker"],
+    "category": "Other CS",
+    "ladder": ["Topics and sessions", "QoS levels", "Retained messages"],
+    "task": "Trace a reconnecting sensor and explain duplicate message handling.",
+    "why": "MQTT provides lightweight topic-based messaging between devices and services.",
+    "prerequisites": ["internet-of-things"],
+    "hours": 14
+  },
+  {
+    "id": "electronics",
+    "name": "Electronics",
+    "aliases": ["digital electronics", "circuit fundamentals"],
+    "category": "Other CS",
+    "ladder": ["Signals and logic", "Timing diagrams", "Power measurement"],
+    "task": "Read a device timing diagram and calculate its sampling window.",
+    "why": "Timing and signal behavior determine whether firmware can read a device reliably.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "quantum-computing",
+    "name": "Quantum computing",
+    "aliases": ["quantum information", "qiskit"],
+    "category": "Other CS",
+    "ladder": [
+      "Qubits and measurement",
+      "Gate composition",
+      "Noise and simulation"
+    ],
+    "task": "Simulate a Bell pair and compare measured frequencies with expected probabilities.",
+    "why": "Quantum circuits transform probability amplitudes before a measurement produces classical outcomes.",
+    "prerequisites": ["linear-algebra"],
+    "hours": 14
+  },
+  {
+    "id": "technical-interviews",
+    "name": "Technical interviews",
+    "aliases": ["behavioral interviews", "star method"],
+    "category": "Other CS",
+    "ladder": [
+      "Problem clarification",
+      "Reasoned tradeoffs",
+      "Evidence-based stories"
+    ],
+    "task": "Write a STAR account that separates your actions from the team's outcome.",
+    "why": "Interview preparation helps engineers communicate a constraint, decision and observed result.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "open-source",
+    "name": "Open source",
+    "aliases": ["open-source contribution", "oss"],
+    "category": "Other CS",
+    "ladder": ["Community norms", "Issue discussion", "Review and maintenance"],
+    "task": "Reproduce a documentation error and submit a scoped correction with context.",
+    "why": "Open-source work depends on maintainers being able to understand and reproduce a proposed change.",
+    "prerequisites": ["git"],
+    "hours": 14
+  },
+  {
+    "id": "portfolio-development",
+    "name": "Portfolio development",
+    "aliases": ["portfolio projects", "github readme"],
+    "category": "Other CS",
+    "ladder": [
+      "Audience and scope",
+      "Reproducible demos",
+      "Evidence of impact"
+    ],
+    "task": "Write a README with setup steps, a screenshot and an honest limitation.",
+    "why": "A portfolio lets an interviewer inspect decisions, evidence and implementation quality.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "requirements-engineering",
+    "name": "Requirements engineering",
+    "aliases": ["requirements analysis"],
+    "category": "Other CS",
+    "ladder": ["User needs", "Acceptance criteria", "Traceability"],
+    "task": "Trace one product requirement from its user need to a verifiable test.",
+    "why": "Traceable requirements connect a user need to behavior the team can verify.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "simulation",
+    "name": "Simulation",
+    "aliases": ["discrete event simulation"],
+    "category": "Other CS",
+    "ladder": ["State and time", "Model assumptions", "Sensitivity analysis"],
+    "task": "Change one input to a queue simulation and compare waiting-time distributions.",
+    "why": "Simulation tests system behavior under controlled assumptions before committing to a design.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "human-computer-interaction",
+    "name": "Human-computer interaction",
+    "aliases": ["hci", "interaction design"],
+    "category": "Other CS",
+    "ladder": ["Mental models", "Task observation", "Usability evaluation"],
+    "task": "Observe a user completing a settings task and document a design revision.",
+    "why": "Observed task behavior reveals interface problems that design reviews can overlook.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "performance-profiling",
+    "name": "Performance profiling",
+    "aliases": ["profiling", "benchmarking"],
+    "category": "Other CS",
+    "ladder": [
+      "Measurement baseline",
+      "Hot-path analysis",
+      "Regression budgets"
+    ],
+    "task": "Collect repeated benchmark runs and report both typical and tail latency.",
+    "why": "Measurement connects performance work to a real bottleneck and a repeatable baseline.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "project-planning",
+    "name": "Project planning",
+    "aliases": ["project management"],
+    "category": "Other CS",
+    "ladder": ["Scope and milestones", "Dependency mapping", "Risk tracking"],
+    "task": "Create a four-week delivery plan with a milestone that tests the largest uncertainty.",
+    "why": "A good plan exposes dependencies and tests the riskiest assumption early.",
+    "prerequisites": [],
+    "hours": 14
+  },
+  {
+    "id": "design-patterns",
+    "name": "Design patterns",
+    "aliases": ["software patterns"],
+    "category": "Other CS",
+    "ladder": ["Interface segregation", "Composition", "Pattern tradeoffs"],
+    "task": "Replace a conditional strategy switch with interchangeable implementations.",
+    "why": "Patterns give teams a shared vocabulary for recurring design tradeoffs.",
+    "prerequisites": ["system-design"],
+    "hours": 14
+  },
+  {
+    "id": "technical-strategy",
+    "name": "Technical strategy",
+    "aliases": ["technology strategy"],
+    "category": "Other CS",
+    "ladder": [
+      "Business constraints",
+      "Capability mapping",
+      "Investment sequencing"
+    ],
+    "task": "Prioritize a platform investment with an explicit cost of delay.",
+    "why": "Technical strategy connects long-lived engineering choices to organizational needs.",
+    "prerequisites": ["product-management"],
+    "hours": 14
+  },
+  {
+    "id": "hardware-interfaces",
+    "name": "Hardware interfaces",
+    "aliases": ["i2c", "spi", "uart"],
+    "category": "Other CS",
+    "ladder": ["Bus signaling", "Transfer protocols", "Timing constraints"],
+    "task": "Compare two sensor buses against a bandwidth and wiring budget.",
+    "why": "Peripheral interfaces set the timing and data-transfer rules shared by hardware and firmware.",
+    "prerequisites": ["electronics"],
+    "hours": 14
+  },
+  {
+    "id": "control-systems",
+    "name": "Control systems",
+    "aliases": ["pid control", "feedback control"],
+    "category": "Other CS",
+    "ladder": ["Feedback loops", "PID tuning", "Stability margins"],
+    "task": "Compare step responses with two controller gains in simulation.",
+    "why": "Feedback control relates a measured state to adjustments that keep a system on target.",
+    "prerequisites": ["simulation"],
+    "hours": 14
+  }
+]

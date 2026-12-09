@@ -1,0 +1,16 @@
+export const links = [
+  ["Career atlas", "/careers"],
+  ["Skill library", "/skills"],
+  ["Course catalog", "/courses"],
+  ["My roadmap", "/roadmap"],
+  ["My dashboard", "/dashboard"],
+  ["Résumé builder", "/resume/builder"],
+  ["Résumé analyzer", "/resume/analyzer"],
+  ["Job match", "/job-match"],
+  ["Interview prep", "/interview-prep"],
+  ["Portfolio projects", "/projects"],
+  ["Market insights", "/insights"],
+  ["Field guides", "/guides"],
+  ["About SkillForge", "/about"],
+  ["Set up my profile", "/onboarding"],
+];

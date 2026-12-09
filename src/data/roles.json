@@ -1,0 +1,3267 @@
+[
+  {
+    "id": "frontend-engineer",
+    "name": "Frontend Engineer",
+    "domain": "Software",
+    "overview": "Makes browser interfaces accessible, responsive, and fast across devices.",
+    "dayInLife": [
+      "Cancel an obsolete search request before it can overwrite newer results.",
+      "Reflow a two-column article at 360px without hiding its navigation.",
+      "Mark up a conference agenda so keyboard and screen reader users can find each session."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "javascript",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "css",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "html",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "react",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "web-accessibility",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "typescript",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "web-performance",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "playwright",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["DevTools", "Playwright", "Vite"],
+    "projects": ["Accessible transit departure board", "Offline reading queue"],
+    "interviewTopics": [
+      "Scope and values",
+      "Grid and flex layouts",
+      "Landmark navigation",
+      "JSX and props"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 84,
+    "trend": [75, 77, 76, 80, 81, 84],
+    "relatedRoles": [
+      "full-stack-engineer",
+      "react-native-developer",
+      "android-developer"
+    ]
+  },
+  {
+    "id": "backend-engineer",
+    "name": "Backend Engineer",
+    "domain": "Software",
+    "overview": "Builds services that preserve data integrity and handle concurrent requests.",
+    "dayInLife": [
+      "Document the retry semantics of a create-order endpoint.",
+      "Find the most recent valid event per customer without double-counting ties.",
+      "Trace conditional requests from a browser to an origin and measure transferred bytes."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "rest-apis",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "http",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "data-modeling",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "nodejs",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "redis",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "postgresql",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "distributed-systems",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["PostgreSQL", "Redis", "OpenAPI"],
+    "projects": ["Idempotent booking service", "Cursor-paginated ledger API"],
+    "interviewTopics": [
+      "Resources and verbs",
+      "Window functions",
+      "Connection reuse",
+      "Keys and grain"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 91,
+    "trend": [82, 84, 83, 87, 88, 91],
+    "relatedRoles": [
+      "full-stack-engineer",
+      "android-developer",
+      "ios-developer"
+    ]
+  },
+  {
+    "id": "full-stack-engineer",
+    "name": "Full-Stack Engineer",
+    "domain": "Software",
+    "overview": "Connects browser workflows, application services, and persistent data.",
+    "dayInLife": [
+      "Cancel an obsolete search request before it can overwrite newer results.",
+      "Document the retry semantics of a create-order endpoint.",
+      "Render a filterable directory with stable keys and keyboard controls."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "javascript",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "rest-apis",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "react",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "typescript",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "nodejs",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "docker",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["React", "PostgreSQL", "Node.js"],
+    "projects": ["Volunteer shift planner", "Community equipment library"],
+    "interviewTopics": [
+      "Scope and values",
+      "Pagination and validation",
+      "Concurrent rendering",
+      "Joins and aggregation"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 87,
+    "trend": [78, 80, 79, 83, 84, 87],
+    "relatedRoles": [
+      "frontend-engineer",
+      "backend-engineer",
+      "react-native-developer"
+    ]
+  },
+  {
+    "id": "android-developer",
+    "name": "Android Developer",
+    "domain": "Software",
+    "overview": "Builds native Android applications and handles mobile lifecycle changes.",
+    "dayInLife": [
+      "Cancel a screen-scoped coroutine when navigation leaves the screen.",
+      "Restore a draft across device rotation and process recreation.",
+      "Write a regression test for the first and last valid page of a listing."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "kotlin",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "android",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "unit-testing",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "rest-apis",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "web-accessibility",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Android Studio", "Jetpack Compose", "Room"],
+    "projects": ["Offline trail notebook", "Transit alert widget"],
+    "interviewTopics": [
+      "Null safety",
+      "Jetpack Compose",
+      "Test isolation",
+      "Resources and verbs"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 76,
+    "trend": [67, 69, 68, 72, 73, 76],
+    "relatedRoles": [
+      "flutter-developer",
+      "backend-engineer",
+      "full-stack-engineer"
+    ]
+  },
+  {
+    "id": "ios-developer",
+    "name": "iOS Developer",
+    "domain": "Software",
+    "overview": "Develops native experiences for Apple devices with predictable state and smooth rendering.",
+    "dayInLife": [
+      "Isolate shared mutable state behind an actor in a task list.",
+      "Keep a reading list accessible after the device goes offline.",
+      "Add a bounded producer-consumer queue and measure contention."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "swift",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "ios",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "concurrency",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "unit-testing",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "rest-apis",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "human-computer-interaction",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Xcode", "SwiftUI", "Instruments"],
+    "projects": ["Accessible medication log", "Offline museum guide"],
+    "interviewTopics": [
+      "Optionals and types",
+      "Navigation and persistence",
+      "Liveness and contention",
+      "Assertions and fixtures"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 75,
+    "trend": [66, 68, 67, 71, 72, 75],
+    "relatedRoles": [
+      "android-developer",
+      "flutter-developer",
+      "react-native-developer"
+    ]
+  },
+  {
+    "id": "flutter-developer",
+    "name": "Flutter Developer",
+    "domain": "Software",
+    "overview": "Shares application logic and interface components across mobile platforms.",
+    "dayInLife": [
+      "Move a CPU-bound parser to an isolate and measure frame timing.",
+      "Build a reusable form widget that preserves state on screen resize.",
+      "Document the retry semantics of a create-order endpoint."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "dart",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "flutter",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "rest-apis",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "unit-testing",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "design-systems",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "android",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Flutter SDK", "DevTools", "Android Studio"],
+    "projects": ["Bilingual recipe organizer", "Offline event itinerary"],
+    "interviewTopics": [
+      "Null safety",
+      "State and navigation",
+      "Idempotency contracts",
+      "Assertions and fixtures"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 71,
+    "trend": [62, 64, 63, 67, 68, 71],
+    "relatedRoles": [
+      "android-developer",
+      "ios-developer",
+      "react-native-developer"
+    ]
+  },
+  {
+    "id": "react-native-developer",
+    "name": "React Native Developer",
+    "domain": "Software",
+    "overview": "Ships mobile workflows using React components and native platform integrations.",
+    "dayInLife": [
+      "Profile a long cross-platform contact list and reduce slow frames.",
+      "Render a filterable directory with stable keys and keyboard controls.",
+      "Model a checkout as a union that rules out impossible payment states."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "react-native",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "react",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "typescript",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "rest-apis",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "android",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "ios",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Expo", "React Native", "Metro"],
+    "projects": [
+      "Cross-platform shift calendar",
+      "Neighborhood field survey app"
+    ],
+    "interviewTopics": [
+      "Native components",
+      "State and effects",
+      "Mapped types and inference",
+      "Resources and verbs"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 74,
+    "trend": [65, 67, 66, 70, 71, 74],
+    "relatedRoles": [
+      "full-stack-engineer",
+      "frontend-engineer",
+      "android-developer"
+    ]
+  },
+  {
+    "id": "game-developer",
+    "name": "Game Developer",
+    "domain": "Software",
+    "overview": "Implements interactive systems under a frame-time budget.",
+    "dayInLife": [
+      "Implement a fixed-step simulation that behaves consistently at two frame rates.",
+      "Draw a textured scene and document each transformation between spaces.",
+      "Compare shortest-path algorithms on weighted and unweighted graphs."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "game-development",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "computer-graphics",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "algorithms",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "csharp",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "unity",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "cpp",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Unity", "Blender", "RenderDoc"],
+    "projects": [
+      "Deterministic puzzle replay",
+      "Frame-time profiler for a small scene"
+    ],
+    "interviewTopics": [
+      "Game loops",
+      "Rasterization",
+      "Dynamic programming",
+      "Types and properties"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 64,
+    "trend": [66, 68, 67, 66, 65, 64],
+    "relatedRoles": [
+      "frontend-engineer",
+      "backend-engineer",
+      "full-stack-engineer"
+    ]
+  },
+  {
+    "id": "firmware-engineer",
+    "name": "Embedded Firmware Engineer",
+    "domain": "Software",
+    "overview": "Writes software close to hardware, balancing memory, power, and real-time deadlines.",
+    "dayInLife": [
+      "Measure how a periodic sensor reading changes the energy budget.",
+      "Design an update state machine that recovers after a power interruption.",
+      "Implement a bounded circular buffer and test wraparound."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "embedded-systems",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "firmware",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "c",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "electronics",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "rtos",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "hardware-interfaces",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["GDB", "PlatformIO", "logic analyzer"],
+    "projects": [
+      "Low-power environmental logger",
+      "Debounced device controller"
+    ],
+    "interviewTopics": [
+      "Registers and memory",
+      "Peripheral drivers",
+      "Defined integer behavior",
+      "Signals and logic"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 76,
+    "trend": [67, 69, 68, 72, 73, 76],
+    "relatedRoles": [
+      "systems-engineer",
+      "frontend-engineer",
+      "backend-engineer"
+    ]
+  },
+  {
+    "id": "systems-engineer",
+    "name": "Systems Engineer",
+    "domain": "Software",
+    "overview": "Develops and measures low-level software where resource ownership matters.",
+    "dayInLife": [
+      "Compare page-fault counts while changing a matrix traversal order.",
+      "Track allocations in a long-running workload and find retained objects.",
+      "Add a bounded producer-consumer queue and measure contention."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "operating-systems",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "memory-management",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "concurrency",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "c",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "rust",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "performance-profiling",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["perf", "GDB", "Cargo"],
+    "projects": ["Bounded in-memory queue", "Memory allocator benchmark"],
+    "interviewTopics": [
+      "Processes and threads",
+      "Allocation lifetimes",
+      "Liveness and contention",
+      "Pointers and arrays"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 81,
+    "trend": [72, 74, 73, 77, 78, 81],
+    "relatedRoles": ["ios-developer", "firmware-engineer", "frontend-engineer"]
+  },
+  {
+    "id": "blockchain-engineer",
+    "name": "Blockchain Engineer",
+    "domain": "Software",
+    "overview": "Models shared state transitions and tests contract invariants.",
+    "dayInLife": [
+      "Compare confirmation assumptions in two public protocol specifications.",
+      "Model an escrow state diagram and test permitted transitions.",
+      "Compare integrity and confidentiality requirements for a backup archive."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "blockchain",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "solidity",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "cryptography",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "distributed-systems",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "unit-testing",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Solidity", "Foundry", "Hardhat"],
+    "projects": [
+      "Test-network escrow state machine",
+      "Deterministic ledger simulator"
+    ],
+    "interviewTopics": [
+      "Blocks and hashes",
+      "Events and interfaces",
+      "Key rotation",
+      "Clocks and ordering"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 57,
+    "trend": [59, 61, 60, 59, 58, 57],
+    "relatedRoles": ["backend-engineer", "android-developer", "ios-developer"]
+  },
+  {
+    "id": "sdet-engineer",
+    "name": "QA / SDET Engineer",
+    "domain": "Software",
+    "overview": "Designs repeatable checks, isolates flaky behavior, and improves release confidence.",
+    "dayInLife": [
+      "Replace a fixed sleep with a meaningful readiness condition.",
+      "Verify a failed payment never produces a completed shipment.",
+      "Write a regression test for the first and last valid page of a listing."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "test-automation",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "integration-testing",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "unit-testing",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "playwright",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "cicd",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "rest-apis",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Playwright", "Vitest", "GitHub Actions"],
+    "projects": [
+      "Cross-browser checkout test suite",
+      "Flaky-test triage dashboard"
+    ],
+    "interviewTopics": [
+      "Test pyramid",
+      "Fixture lifecycle",
+      "Test isolation",
+      "Accessible locators"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 80,
+    "trend": [71, 73, 72, 76, 77, 80],
+    "relatedRoles": ["android-developer", "ios-developer", "flutter-developer"]
+  },
+  {
+    "id": "technical-writer",
+    "name": "Technical Writer",
+    "domain": "Software",
+    "overview": "Turns complex interfaces into examples, reference material, and task-based guides.",
+    "dayInLife": [
+      "Rewrite a setup guide and test it with a first-time contributor.",
+      "Document a pagination change with an example request and response.",
+      "Find the first change that broke a documented behavior using bisect."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "technical-writing",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "api-documentation",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "git",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "requirements-engineering",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "user-research",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Markdown", "OpenAPI", "Git"],
+    "projects": ["Runnable API quickstart", "Documentation usability study"],
+    "interviewTopics": [
+      "Audience and intent",
+      "Runnable examples",
+      "History diagnosis",
+      "User needs"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 66,
+    "trend": [57, 59, 58, 62, 63, 66],
+    "relatedRoles": [
+      "developer-advocate",
+      "frontend-engineer",
+      "backend-engineer"
+    ]
+  },
+  {
+    "id": "developer-advocate",
+    "name": "Developer Advocate",
+    "domain": "Software",
+    "overview": "Builds examples, teaches developer workflows, and takes feedback to product teams.",
+    "dayInLife": [
+      "Convert feedback from a workshop into a prioritized documentation issue.",
+      "Rewrite a setup guide and test it with a first-time contributor.",
+      "Document a pagination change with an example request and response."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "developer-relations",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "technical-writing",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "api-documentation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "stakeholder-communication",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "open-source",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["GitHub", "OBS", "Markdown"],
+    "projects": [
+      "SDK workshop with exercises",
+      "Developer onboarding feedback study"
+    ],
+    "interviewTopics": [
+      "Audience discovery",
+      "Task-oriented instructions",
+      "Compatibility notes",
+      "Audience mapping"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 62,
+    "trend": [64, 66, 65, 64, 63, 62],
+    "relatedRoles": [
+      "technical-writer",
+      "frontend-engineer",
+      "backend-engineer"
+    ]
+  },
+  {
+    "id": "devops-engineer",
+    "name": "DevOps Engineer",
+    "domain": "Cloud",
+    "overview": "Makes software delivery reproducible with build pipelines and declarative infrastructure.",
+    "dayInLife": [
+      "Design a release workflow that promotes the exact tested artifact.",
+      "Explain a process slowdown with CPU, memory and I/O observations.",
+      "Reduce a container image while preserving its runtime dependencies."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "cicd",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "linux",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "docker",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "infrastructure-as-code",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "terraform",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "kubernetes",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "observability",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["GitHub Actions", "Docker", "Terraform"],
+    "projects": [
+      "Release pipeline with rollback",
+      "Versioned environment blueprint"
+    ],
+    "interviewTopics": [
+      "Build and test stages",
+      "Services and logs",
+      "Multi-stage builds",
+      "Declarative resources"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 87,
+    "trend": [78, 80, 79, 83, 84, 87],
+    "relatedRoles": ["platform-engineer", "sre-engineer", "cloud-engineer"]
+  },
+  {
+    "id": "sre-engineer",
+    "name": "Site Reliability Engineer",
+    "domain": "Cloud",
+    "overview": "Measures service reliability, manages error budgets, and reduces operational toil.",
+    "dayInLife": [
+      "Calculate the monthly error budget for a service and define a release policy.",
+      "Follow one failed request across two services using a trace ID.",
+      "Write a timeline from a service outage and assign a measurable follow-up."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "site-reliability-engineering",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "observability",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "incident-response",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "linux",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "networking",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "prometheus",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "capacity-planning",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Prometheus", "Grafana", "OpenTelemetry"],
+    "projects": ["Error-budget dashboard", "Load-shedding simulation"],
+    "interviewTopics": [
+      "SLIs and SLOs",
+      "Trace correlation",
+      "Blameless review",
+      "Permissions and processes"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 89,
+    "trend": [80, 82, 81, 85, 86, 89],
+    "relatedRoles": ["devops-engineer", "cloud-engineer", "platform-engineer"]
+  },
+  {
+    "id": "cloud-engineer",
+    "name": "Cloud Engineer",
+    "domain": "Cloud",
+    "overview": "Provisions and maintains cloud networks, access controls, and compute resources.",
+    "dayInLife": [
+      "Design a two-zone service and trace recovery from a zone outage.",
+      "Trace a slow request through DNS lookup, connection and response timing.",
+      "Review a sample permission matrix for unnecessary access and propose narrower roles."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "aws",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "networking",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "identity-and-access-management",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "terraform",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "cloud-architecture",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "linux",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["AWS CLI", "Terraform", "CloudWatch"],
+    "projects": [
+      "Least-privilege application environment",
+      "Restore-tested backup blueprint"
+    ],
+    "interviewTopics": [
+      "Regions and identity",
+      "DNS and routing",
+      "Access reviews",
+      "Providers and resources"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 88,
+    "trend": [79, 81, 80, 84, 85, 88],
+    "relatedRoles": ["solutions-architect", "devops-engineer", "sre-engineer"]
+  },
+  {
+    "id": "platform-engineer",
+    "name": "Platform Engineer",
+    "domain": "Cloud",
+    "overview": "Provides supported self-service deployment workflows for application teams.",
+    "dayInLife": [
+      "Roll back a failed deployment and document its readiness conditions.",
+      "Compare the desired and observed state of a tagged development environment.",
+      "Design a release workflow that promotes the exact tested artifact."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "kubernetes",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "infrastructure-as-code",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "cicd",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "observability",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "terraform",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "helm",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "argo-cd",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Kubernetes", "Helm", "Argo CD"],
+    "projects": [
+      "Service template with health checks",
+      "Self-service namespace catalog"
+    ],
+    "interviewTopics": [
+      "Pods and deployments",
+      "Drift detection",
+      "Rollback gates",
+      "Logs and metrics"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 90,
+    "trend": [81, 83, 82, 86, 87, 90],
+    "relatedRoles": ["devops-engineer", "sre-engineer", "cloud-engineer"]
+  },
+  {
+    "id": "solutions-architect",
+    "name": "Solutions Architect",
+    "domain": "Cloud",
+    "overview": "Translates business constraints into a documented architecture and migration plan.",
+    "dayInLife": [
+      "Compare two regional designs against a recovery-time target.",
+      "Sketch a notification service and estimate its peak queue depth.",
+      "Write two versions of a release decision for engineering and customer support."
+    ],
+    "levels": ["Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "cloud-architecture",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "system-design",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "stakeholder-communication",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "networking",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "requirements-engineering",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "aws",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Architecture diagrams", "AWS Pricing Calculator", "Terraform"],
+    "projects": [
+      "Resilient booking architecture",
+      "Staged migration decision record"
+    ],
+    "interviewTopics": [
+      "Network boundaries",
+      "Capacity and partitioning",
+      "Escalation paths",
+      "IP addressing"
+    ],
+    "salary": {
+      "inr": [1500000, 5000000],
+      "usd": [110000, 195000]
+    },
+    "demand": 86,
+    "trend": [77, 79, 78, 82, 83, 86],
+    "relatedRoles": ["cloud-engineer", "sre-engineer", "finops-analyst"]
+  },
+  {
+    "id": "finops-analyst",
+    "name": "FinOps Analyst",
+    "domain": "Cloud",
+    "overview": "Explains infrastructure spend and connects cost changes to workload and ownership.",
+    "dayInLife": [
+      "Attribute a shared compute bill to products and model an idle-capacity reduction.",
+      "Find the most recent valid event per customer without double-counting ties.",
+      "Show city-level trends without suppressing small-sample uncertainty."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "cloud-economics",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "data-visualization",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "aws",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "capacity-planning",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Cloud Billing exports", "SQL", "Power BI"],
+    "projects": ["Cost-per-customer report", "Idle-resource review workbook"],
+    "interviewTopics": [
+      "Cost allocation",
+      "Window functions",
+      "Uncertainty displays",
+      "Regions and identity"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 78,
+    "trend": [69, 71, 70, 74, 75, 78],
+    "relatedRoles": ["sre-engineer", "cloud-engineer", "solutions-architect"]
+  },
+  {
+    "id": "data-analyst",
+    "name": "Data Analyst",
+    "domain": "Data",
+    "overview": "Transforms operational records into metrics that support a decision.",
+    "dayInLife": [
+      "Find the most recent valid event per customer without double-counting ties.",
+      "Design validation rules for a customer table with duplicate identifiers.",
+      "Show city-level trends without suppressing small-sample uncertainty."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "sql",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "data-cleaning",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "data-visualization",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "statistics",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "excel",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "tableau",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "python",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["SQL", "Tableau", "Excel"],
+    "projects": [
+      "Cohort retention report",
+      "Public transit punctuality analysis"
+    ],
+    "interviewTopics": [
+      "Joins and aggregation",
+      "Entity resolution",
+      "Uncertainty displays",
+      "Distributions and sampling"
+    ],
+    "salary": {
+      "inr": [500000, 2600000],
+      "usd": [65000, 145000]
+    },
+    "demand": 86,
+    "trend": [77, 79, 78, 82, 83, 86],
+    "relatedRoles": ["bi-developer", "data-engineer", "analytics-engineer"]
+  },
+  {
+    "id": "data-engineer",
+    "name": "Data Engineer",
+    "domain": "Data",
+    "overview": "Builds dependable ingestion and transformation pipelines with clear data contracts.",
+    "dayInLife": [
+      "Backfill an event pipeline without duplicating existing rows.",
+      "Find the most recent valid event per customer without double-counting ties.",
+      "Model product history so an old sale keeps its historical category."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "etl",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "data-modeling",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "python",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "airflow",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "spark",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "kafka",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Airflow", "Spark", "PostgreSQL"],
+    "projects": [
+      "Incremental trip-data pipeline",
+      "Late-event reconciliation job"
+    ],
+    "interviewTopics": [
+      "Ingestion and transforms",
+      "Window functions",
+      "Slowly changing dimensions",
+      "Collections and control flow"
+    ],
+    "salary": {
+      "inr": [500000, 2600000],
+      "usd": [65000, 145000]
+    },
+    "demand": 93,
+    "trend": [84, 86, 85, 89, 90, 93],
+    "relatedRoles": ["data-analyst", "analytics-engineer", "bi-developer"]
+  },
+  {
+    "id": "analytics-engineer",
+    "name": "Analytics Engineer",
+    "domain": "Data",
+    "overview": "Maintains tested transformations and reusable analytics models in a warehouse.",
+    "dayInLife": [
+      "Create a tested revenue model with an explicit grain.",
+      "Find the most recent valid event per customer without double-counting ties.",
+      "Explain how a weekly inventory snapshot differs from a sales transaction."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "dbt",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "dimensional-modeling",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "data-quality",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "data-warehousing",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "bigquery",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["dbt", "BigQuery", "Git"],
+    "projects": [
+      "Tested orders-to-revenue model",
+      "Documented attribution mart"
+    ],
+    "interviewTopics": [
+      "Models and sources",
+      "Window functions",
+      "Snapshot facts",
+      "Schema checks"
+    ],
+    "salary": {
+      "inr": [500000, 2600000],
+      "usd": [65000, 145000]
+    },
+    "demand": 86,
+    "trend": [77, 79, 78, 82, 83, 86],
+    "relatedRoles": ["bi-developer", "data-analyst", "data-engineer"]
+  },
+  {
+    "id": "bi-developer",
+    "name": "BI Developer",
+    "domain": "Data",
+    "overview": "Creates semantic models and dashboards with consistent metric definitions.",
+    "dayInLife": [
+      "Reconcile two dashboards that disagree on the definition of active users.",
+      "Calculate a ratio that remains accurate under region filters.",
+      "Find the most recent valid event per customer without double-counting ties."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "business-intelligence",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "power-bi",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "dimensional-modeling",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "data-visualization",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "tableau",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Power BI", "SQL Server", "Tableau"],
+    "projects": ["Inventory reporting model", "Executive sales dashboard"],
+    "interviewTopics": [
+      "Stakeholder metrics",
+      "DAX measures",
+      "Execution plans",
+      "Fact grain"
+    ],
+    "salary": {
+      "inr": [500000, 2600000],
+      "usd": [65000, 145000]
+    },
+    "demand": 79,
+    "trend": [70, 72, 71, 75, 76, 79],
+    "relatedRoles": ["data-analyst", "analytics-engineer", "data-engineer"]
+  },
+  {
+    "id": "database-administrator",
+    "name": "Database Administrator",
+    "domain": "Data",
+    "overview": "Operates databases, verifies restore procedures, and monitors query performance.",
+    "dayInLife": [
+      "Restore a sample database to just before a mistaken update.",
+      "Find the most recent valid event per customer without double-counting ties.",
+      "Run two concurrent updates and explain the resulting isolation behavior."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "database-administration",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "postgresql",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "query-optimization",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "data-protection",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "capacity-planning",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["PostgreSQL", "pg_stat_statements", "pgBackRest"],
+    "projects": [
+      "Point-in-time recovery rehearsal",
+      "Slow-query investigation notebook"
+    ],
+    "interviewTopics": [
+      "Backups and roles",
+      "Window functions",
+      "Transaction isolation",
+      "Execution plans"
+    ],
+    "salary": {
+      "inr": [500000, 2600000],
+      "usd": [65000, 145000]
+    },
+    "demand": 73,
+    "trend": [64, 66, 65, 69, 70, 73],
+    "relatedRoles": ["data-analyst", "data-engineer", "analytics-engineer"]
+  },
+  {
+    "id": "ml-engineer",
+    "name": "ML Engineer",
+    "domain": "AI/ML",
+    "overview": "Turns trained models into measurable, maintainable prediction services.",
+    "dayInLife": [
+      "Compare a simple baseline with a learned model on an untouched test set.",
+      "Stream a log one record at a time and test malformed input.",
+      "Tag failures in a held-out set and report confidence intervals by category."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "machine-learning",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "python",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "scikit-learn",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "model-serving",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "docker",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "mlops",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["scikit-learn", "MLflow", "FastAPI"],
+    "projects": [
+      "Latency-budgeted recommendation service",
+      "Batch classifier with drift checks"
+    ],
+    "interviewTopics": [
+      "Train and test splits",
+      "Iterators and context managers",
+      "Regression analysis",
+      "Estimators and pipelines"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 94,
+    "trend": [85, 87, 86, 90, 91, 94],
+    "relatedRoles": ["mlops-engineer", "data-scientist", "applied-scientist"]
+  },
+  {
+    "id": "data-scientist",
+    "name": "Data Scientist",
+    "domain": "AI/ML",
+    "overview": "Uses statistical reasoning and experiments to estimate effects and evaluate predictions.",
+    "dayInLife": [
+      "Estimate an interval for a conversion rate and state its assumptions.",
+      "Stream a log one record at a time and test malformed input.",
+      "Compare a simple baseline with a learned model on an untouched test set."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "statistics",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "python",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "machine-learning",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "experiment-design",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "sql",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "feature-engineering",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Jupyter", "pandas", "scikit-learn"],
+    "projects": [
+      "Churn model with calibration report",
+      "Controlled experiment analysis"
+    ],
+    "interviewTopics": [
+      "Distributions and sampling",
+      "Iterators and context managers",
+      "Error analysis",
+      "Hypotheses and metrics"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 88,
+    "trend": [79, 81, 80, 84, 85, 88],
+    "relatedRoles": ["ml-engineer", "applied-scientist", "data-analyst"]
+  },
+  {
+    "id": "applied-scientist",
+    "name": "Applied Scientist",
+    "domain": "AI/ML",
+    "overview": "Tests modeling hypotheses against strong baselines for a specific product problem.",
+    "dayInLife": [
+      "Plan an ablation that isolates one change from a published baseline.",
+      "Estimate an interval for a conversion rate and state its assumptions.",
+      "Tag failures in a held-out set and report confidence intervals by category."
+    ],
+    "levels": ["Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "research-methods",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "statistics",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "machine-learning",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "optimization",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "pytorch",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["PyTorch", "Jupyter", "MLflow"],
+    "projects": [
+      "Ranking model ablation study",
+      "Forecasting benchmark with error slices"
+    ],
+    "interviewTopics": [
+      "Problem formulation",
+      "Confidence intervals",
+      "Regression analysis",
+      "Train and test splits"
+    ],
+    "salary": {
+      "inr": [1500000, 5000000],
+      "usd": [110000, 195000]
+    },
+    "demand": 82,
+    "trend": [73, 75, 74, 78, 79, 82],
+    "relatedRoles": ["ai-research-scientist", "ml-engineer", "data-scientist"]
+  },
+  {
+    "id": "deep-learning-engineer",
+    "name": "Deep Learning Engineer",
+    "domain": "AI/ML",
+    "overview": "Trains neural networks and balances quality, throughput, and memory.",
+    "dayInLife": [
+      "Overfit a tiny batch to check that the training loop can learn.",
+      "Audit a training step for stale gradients and verify a decreasing loss.",
+      "Approximate a matrix at two ranks and compare reconstruction errors."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "deep-learning",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "pytorch",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "linear-algebra",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "gpu-computing",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "tensorflow",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["PyTorch", "TensorBoard", "CUDA profiler"],
+    "projects": [
+      "Image classifier ablation notebook",
+      "Inference memory benchmark"
+    ],
+    "interviewTopics": [
+      "Layers and losses",
+      "Training loops",
+      "Singular value decomposition",
+      "Evaluation sets"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 84,
+    "trend": [75, 77, 76, 80, 81, 84],
+    "relatedRoles": [
+      "computer-vision-engineer",
+      "ai-research-scientist",
+      "applied-scientist"
+    ]
+  },
+  {
+    "id": "nlp-engineer",
+    "name": "NLP Engineer",
+    "domain": "AI/ML",
+    "overview": "Builds and evaluates language-processing systems across text domains.",
+    "dayInLife": [
+      "Measure classification errors by document length and language variety.",
+      "Visualize a causal mask and explain which tokens may exchange information.",
+      "Tag failures in a held-out set and report confidence intervals by category."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "natural-language-processing",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "transformers",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "python",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "hugging-face",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "embeddings",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Transformers", "spaCy", "Datasets"],
+    "projects": [
+      "Multilingual intent classifier",
+      "Named-entity error analysis"
+    ],
+    "interviewTopics": [
+      "Tokenization",
+      "Positional signals",
+      "Regression analysis",
+      "Collections and control flow"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 84,
+    "trend": [75, 77, 76, 80, 81, 84],
+    "relatedRoles": ["ml-engineer", "llm-engineer", "rag-engineer"]
+  },
+  {
+    "id": "computer-vision-engineer",
+    "name": "Computer Vision Engineer",
+    "domain": "AI/ML",
+    "overview": "Turns image data into tested perception pipelines and measures failure modes.",
+    "dayInLife": [
+      "Evaluate object detection on small and partially occluded objects.",
+      "Align two images and visualize the mismatched feature correspondences.",
+      "Overfit a tiny batch to check that the training loop can learn."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "computer-vision",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "opencv",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "deep-learning",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "pytorch",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "data-annotation",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["OpenCV", "PyTorch", "CVAT"],
+    "projects": ["Object counting benchmark", "Lighting robustness evaluation"],
+    "interviewTopics": [
+      "Image tensors",
+      "Geometric transforms",
+      "Regularization",
+      "Evaluation sets"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 83,
+    "trend": [74, 76, 75, 79, 80, 83],
+    "relatedRoles": [
+      "deep-learning-engineer",
+      "applied-scientist",
+      "ai-research-scientist"
+    ]
+  },
+  {
+    "id": "llm-engineer",
+    "name": "GenAI / LLM Engineer",
+    "domain": "AI/ML",
+    "overview": "Evaluates and adapts language models against task-specific quality and cost constraints.",
+    "dayInLife": [
+      "Compare outputs at two decoding settings against a fixed evaluation rubric.",
+      "Test two prompt versions on the same held-out examples and score failures.",
+      "Tag failures in a held-out set and report confidence intervals by category."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "large-language-models",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "prompt-engineering",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "transformers",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "fine-tuning",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "lora",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "qlora",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Hugging Face", "PyTorch", "PEFT"],
+    "projects": [
+      "Small-model summarization benchmark",
+      "LoRA adaptation report"
+    ],
+    "interviewTopics": [
+      "Token prediction",
+      "Few-shot examples",
+      "Regression analysis",
+      "Attention and masks"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 92,
+    "trend": [83, 85, 84, 88, 89, 92],
+    "relatedRoles": ["prompt-engineer", "nlp-engineer", "ml-engineer"]
+  },
+  {
+    "id": "prompt-engineer",
+    "name": "Prompt / AI Engineer",
+    "domain": "AI/ML",
+    "overview": "Designs reproducible prompt experiments and checks behavior on challenging inputs.",
+    "dayInLife": [
+      "Test two prompt versions on the same held-out examples and score failures.",
+      "Tag failures in a held-out set and report confidence intervals by category.",
+      "Compare outputs at two decoding settings against a fixed evaluation rubric."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "prompt-engineering",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "large-language-models",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "responsible-ai",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "experiment-design",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["JSON Schema", "Jupyter", "Git"],
+    "projects": [
+      "Structured extraction evaluation suite",
+      "Prompt regression report"
+    ],
+    "interviewTopics": [
+      "Task constraints",
+      "Rubrics and metrics",
+      "Inference tradeoffs",
+      "Risk context"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 77,
+    "trend": [68, 70, 69, 73, 74, 77],
+    "relatedRoles": [
+      "llm-engineer",
+      "ai-product-manager",
+      "responsible-ai-engineer"
+    ]
+  },
+  {
+    "id": "rag-engineer",
+    "name": "RAG / Agents Engineer",
+    "domain": "AI/ML",
+    "overview": "Builds retrieval and tool-using systems with traceable evidence and bounded permissions.",
+    "dayInLife": [
+      "Trace a wrong answer to retrieval, context selection or generation.",
+      "Compare reciprocal rank for lexical and semantic search over the same corpus.",
+      "Inspect nearest neighbors before and after normalizing vectors."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "rag",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "information-retrieval",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "embeddings",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "vector-databases",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "ai-agents",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "model-context-protocol",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["LlamaIndex", "LangChain", "FAISS"],
+    "projects": [
+      "Cited handbook search",
+      "Read-only tool assistant with evaluation traces"
+    ],
+    "interviewTopics": [
+      "Chunking and retrieval",
+      "Lexical and dense retrieval",
+      "Neighborhood evaluation",
+      "Evaluation sets"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 90,
+    "trend": [81, 83, 82, 86, 87, 90],
+    "relatedRoles": ["nlp-engineer", "ml-engineer", "applied-scientist"]
+  },
+  {
+    "id": "mlops-engineer",
+    "name": "MLOps Engineer",
+    "domain": "AI/ML",
+    "overview": "Versions datasets and models, automates promotion, and monitors deployed behavior.",
+    "dayInLife": [
+      "Document a rollback policy for a model with deteriorating slice performance.",
+      "Distinguish feature drift from a change in label collection.",
+      "Benchmark a small model at two batch sizes using p95 latency."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "mlops",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-monitoring",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-serving",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "docker",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "cicd",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "kubernetes",
+        "weight": 2,
+        "required": false
+      },
+      {
+        "skillId": "mlflow",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["MLflow", "Docker", "Kubernetes"],
+    "projects": [
+      "Registry-backed model release pipeline",
+      "Drift incident review dashboard"
+    ],
+    "interviewTopics": [
+      "Experiment tracking",
+      "Drift signals",
+      "Latency and cost targets",
+      "Images and layers"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 89,
+    "trend": [80, 82, 81, 85, 86, 89],
+    "relatedRoles": ["ml-engineer", "devops-engineer", "platform-engineer"]
+  },
+  {
+    "id": "ai-research-scientist",
+    "name": "AI Research Scientist",
+    "domain": "AI/ML",
+    "overview": "Develops research questions and tests hypotheses through controlled experiments.",
+    "dayInLife": [
+      "Plan an ablation that isolates one change from a published baseline.",
+      "Overfit a tiny batch to check that the training loop can learn.",
+      "Approximate a matrix at two ranks and compare reconstruction errors."
+    ],
+    "levels": ["Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "research-methods",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "deep-learning",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "linear-algebra",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "optimization",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "pytorch",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "jax",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["JAX", "PyTorch", "LaTeX"],
+    "projects": [
+      "Small-scale paper reproduction",
+      "Optimizer sensitivity study"
+    ],
+    "interviewTopics": [
+      "Problem formulation",
+      "Backpropagation",
+      "Singular value decomposition",
+      "Objectives and gradients"
+    ],
+    "salary": {
+      "inr": [1500000, 5000000],
+      "usd": [110000, 195000]
+    },
+    "demand": 78,
+    "trend": [69, 71, 70, 74, 75, 78],
+    "relatedRoles": [
+      "applied-scientist",
+      "deep-learning-engineer",
+      "computer-vision-engineer"
+    ]
+  },
+  {
+    "id": "rl-engineer",
+    "name": "Reinforcement Learning Engineer",
+    "domain": "AI/ML",
+    "overview": "Evaluates policies in simulated environments with careful reward and seed design.",
+    "dayInLife": [
+      "Compare two policies under identical seeds and report return variance.",
+      "Update a prior using a diagnostic result and explain the base-rate effect.",
+      "Compare optimizer trajectories on an ill-conditioned quadratic."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "reinforcement-learning",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "probability",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "optimization",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "simulation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "pytorch",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Gymnasium", "PyTorch", "NumPy"],
+    "projects": [
+      "Grid-world policy comparison",
+      "Offline policy evaluation notebook"
+    ],
+    "interviewTopics": [
+      "States and rewards",
+      "Random variables",
+      "Constrained optimization",
+      "State and time"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 69,
+    "trend": [60, 62, 61, 65, 66, 69],
+    "relatedRoles": [
+      "applied-scientist",
+      "ai-research-scientist",
+      "deep-learning-engineer"
+    ]
+  },
+  {
+    "id": "robotics-engineer",
+    "name": "Robotics / Perception Engineer",
+    "domain": "AI/ML",
+    "overview": "Combines sensor measurements and evaluates perception and control in simulation.",
+    "dayInLife": [
+      "Plot a simulated arm trajectory and measure its final position error.",
+      "Fuse synthetic position readings and inspect residuals after a timestamp offset.",
+      "Compare step responses with two controller gains in simulation."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "robotics",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "sensor-fusion",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "control-systems",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "computer-vision",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "cpp",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "simulation",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["ROS 2", "Gazebo", "OpenCV"],
+    "projects": [
+      "Simulated warehouse localization",
+      "Sensor calibration residual report"
+    ],
+    "interviewTopics": [
+      "Coordinate frames",
+      "State estimation",
+      "Stability margins",
+      "Image tensors"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 78,
+    "trend": [69, 71, 70, 74, 75, 78],
+    "relatedRoles": ["computer-vision-engineer", "rl-engineer", "ml-engineer"]
+  },
+  {
+    "id": "ai-product-manager",
+    "name": "AI Product Manager",
+    "domain": "AI/ML",
+    "overview": "Defines useful AI behaviors, evaluation criteria, and rollout decisions.",
+    "dayInLife": [
+      "Define when an automated suggestion must defer to a reviewer.",
+      "Choose a success measure and a guardrail for a developer onboarding change.",
+      "Tag failures in a held-out set and report confidence intervals by category."
+    ],
+    "levels": ["Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "ai-product-strategy",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "product-management",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "user-research",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "responsible-ai",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Product briefs", "Jupyter", "metric dashboards"],
+    "projects": [
+      "Assistant acceptance-test catalog",
+      "Human review workflow specification"
+    ],
+    "interviewTopics": [
+      "User outcomes",
+      "Prioritization",
+      "Regression analysis",
+      "Interview design"
+    ],
+    "salary": {
+      "inr": [1500000, 5000000],
+      "usd": [110000, 195000]
+    },
+    "demand": 80,
+    "trend": [71, 73, 72, 76, 77, 80],
+    "relatedRoles": [
+      "prompt-engineer",
+      "responsible-ai-engineer",
+      "ml-engineer"
+    ]
+  },
+  {
+    "id": "responsible-ai-engineer",
+    "name": "Responsible AI / Safety Engineer",
+    "domain": "AI/ML",
+    "overview": "Evaluates group-level behavior, documents limitations, and designs oversight processes.",
+    "dayInLife": [
+      "Write a risk register with affected users, mitigations and monitoring signals.",
+      "Compare false-positive rates across groups and document uncertainty.",
+      "Tag failures in a held-out set and report confidence intervals by category."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "responsible-ai",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "fairness-evaluation",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "model-evaluation",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "privacy-engineering",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "explainability",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Fairlearn", "model cards", "Python"],
+    "projects": [
+      "Subgroup performance audit",
+      "Model card with release criteria"
+    ],
+    "interviewTopics": [
+      "Risk context",
+      "Threshold tradeoffs",
+      "Regression analysis",
+      "Data inventories"
+    ],
+    "salary": {
+      "inr": [600000, 3500000],
+      "usd": [85000, 180000]
+    },
+    "demand": 83,
+    "trend": [74, 76, 75, 79, 80, 83],
+    "relatedRoles": ["prompt-engineer", "ai-product-manager", "ml-engineer"]
+  },
+  {
+    "id": "security-analyst",
+    "name": "Security Analyst",
+    "domain": "Security",
+    "overview": "Triages alerts, preserves evidence, and documents appropriate response actions.",
+    "dayInLife": [
+      "Classify synthetic authentication alerts and record why each needs review.",
+      "Build an alert summary from synthetic logs and document false positives.",
+      "Write a timeline from a service outage and assign a measurable follow-up."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "security-monitoring",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "siem",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "incident-response",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "networking",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "security-reporting",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "linux",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["SIEM", "Wireshark", "case management"],
+    "projects": [
+      "Labeled alert triage workbook",
+      "Incident timeline from sample logs"
+    ],
+    "interviewTopics": [
+      "Event context",
+      "Event normalization",
+      "Blameless review",
+      "IP addressing"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 91,
+    "trend": [82, 84, 83, 87, 88, 91],
+    "relatedRoles": ["dfir-analyst", "sre-engineer", "penetration-tester"]
+  },
+  {
+    "id": "penetration-tester",
+    "name": "Penetration Tester",
+    "domain": "Security",
+    "overview": "Assesses controls within a defined authorization scope and communicates risk and remediation evidence.",
+    "dayInLife": [
+      "Write a bounded assessment brief and verify a documented configuration fix against its acceptance criteria.",
+      "Review a password-reset design for expiry, rate limiting and audit coverage.",
+      "Prioritize published dependency advisories using asset criticality and available fixes."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "security-assessment",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "secure-design-review",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "vulnerability-management",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "security-reporting",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "threat-modeling",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "risk-assessment",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["Assessment checklists", "risk register", "issue tracker"],
+    "projects": [
+      "Rules-of-engagement and reporting pack",
+      "Remediation verification matrix"
+    ],
+    "interviewTopics": [
+      "Scope and consent",
+      "Misuse cases",
+      "Remediation verification",
+      "Evidence citation"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 76,
+    "trend": [67, 69, 68, 72, 73, 76],
+    "relatedRoles": ["appsec-engineer", "grc-analyst", "security-analyst"]
+  },
+  {
+    "id": "cloud-security-engineer",
+    "name": "Cloud Security Engineer",
+    "domain": "Security",
+    "overview": "Reviews cloud permissions and configurations and verifies protective controls.",
+    "dayInLife": [
+      "Audit a sample storage policy and document the expected access boundary.",
+      "Review a sample permission matrix for unnecessary access and propose narrower roles.",
+      "Trace a slow request through DNS lookup, connection and response timing."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "cloud-security",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "identity-and-access-management",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "networking",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "terraform",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "data-protection",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["CloudTrail", "IAM Access Analyzer", "Terraform"],
+    "projects": [
+      "IAM entitlement review",
+      "Cloud configuration compliance dashboard"
+    ],
+    "interviewTopics": [
+      "Shared responsibility",
+      "Policy evaluation",
+      "Latency diagnosis",
+      "Providers and resources"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 90,
+    "trend": [81, 83, 82, 86, 87, 90],
+    "relatedRoles": ["cloud-engineer", "security-analyst", "penetration-tester"]
+  },
+  {
+    "id": "appsec-engineer",
+    "name": "Application Security Engineer",
+    "domain": "Security",
+    "overview": "Reviews software designs and dependencies and helps teams fix insecure defaults.",
+    "dayInLife": [
+      "Review a generated form handler and replace unsafe string concatenation with parameter binding.",
+      "Review a design diagram and assign a preventive control to each trust boundary.",
+      "Review a password-reset design for expiry, rate limiting and audit coverage."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "secure-coding",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "threat-modeling",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "secure-design-review",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "software-supply-chain",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "oauth",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["CodeQL", "dependency inventory", "GitHub Actions"],
+    "projects": [
+      "Threat model for a booking app",
+      "Dependency review and update policy"
+    ],
+    "interviewTopics": [
+      "Validation boundaries",
+      "Trust boundaries",
+      "Control validation",
+      "Dependency inventory"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 88,
+    "trend": [79, 81, 80, 84, 85, 88],
+    "relatedRoles": [
+      "penetration-tester",
+      "security-analyst",
+      "cloud-security-engineer"
+    ]
+  },
+  {
+    "id": "dfir-analyst",
+    "name": "DFIR Analyst",
+    "domain": "Security",
+    "overview": "Reconstructs event sequences from preserved evidence and documents confidence levels.",
+    "dayInLife": [
+      "Reconstruct a benign file-change timeline from supplied audit records.",
+      "Summarize a supplied incident timeline with separate facts and hypotheses.",
+      "Write a timeline from a service outage and assign a measurable follow-up."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "digital-forensics",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "incident-forensics",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "incident-response",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "security-reporting",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "operating-systems",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Timeline tools", "hash utilities", "case notes"],
+    "projects": [
+      "Evidence handling log",
+      "Synthetic incident timeline reconstruction"
+    ],
+    "interviewTopics": [
+      "Evidence integrity",
+      "Evidence correlation",
+      "Blameless review",
+      "Evidence citation"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 82,
+    "trend": [73, 75, 74, 78, 79, 82],
+    "relatedRoles": ["security-analyst", "penetration-tester", "grc-analyst"]
+  },
+  {
+    "id": "grc-analyst",
+    "name": "GRC Analyst",
+    "domain": "Security",
+    "overview": "Maps policy commitments to controls, evidence, and accountable owners.",
+    "dayInLife": [
+      "Associate a retention policy with its owner, evidence and review date.",
+      "Rank three business risks and state the assumptions behind each rating.",
+      "Remove unnecessary personal fields from a signup schema."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "security-governance",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "risk-assessment",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "privacy-engineering",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "business-continuity",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "security-reporting",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Risk register", "control matrix", "issue tracker"],
+    "projects": [
+      "Control-evidence tracker",
+      "Business continuity tabletop brief"
+    ],
+    "interviewTopics": [
+      "Control ownership",
+      "Control effectiveness",
+      "Retention design",
+      "Impact analysis"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 81,
+    "trend": [72, 74, 73, 77, 78, 81],
+    "relatedRoles": ["penetration-tester", "security-analyst", "dfir-analyst"]
+  },
+  {
+    "id": "software-architect",
+    "name": "Software Architect",
+    "domain": "Other CS",
+    "overview": "Develops architecture decisions and tests whether a design satisfies quality constraints.",
+    "dayInLife": [
+      "Write an ADR that records a rejected option and its revisit condition.",
+      "Sketch a notification service and estimate its peak queue depth.",
+      "Trace a stale read during a replica delay and specify a consistency guarantee."
+    ],
+    "levels": ["Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "architecture-decisions",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "system-design",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "distributed-systems",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "requirements-engineering",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "technical-strategy",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["C4 diagrams", "ADRs", "OpenAPI"],
+    "projects": [
+      "Architecture decision record portfolio",
+      "Service boundary evaluation"
+    ],
+    "interviewTopics": [
+      "Constraints and options",
+      "Capacity and partitioning",
+      "Consistency models",
+      "User needs"
+    ],
+    "salary": {
+      "inr": [1500000, 5000000],
+      "usd": [110000, 195000]
+    },
+    "demand": 81,
+    "trend": [72, 74, 73, 77, 78, 81],
+    "relatedRoles": [
+      "engineering-manager",
+      "technical-product-manager",
+      "solutions-architect"
+    ]
+  },
+  {
+    "id": "engineering-manager",
+    "name": "Engineering Manager",
+    "domain": "Other CS",
+    "overview": "Supports engineers, aligns delivery with goals, and develops team operating practices.",
+    "dayInLife": [
+      "Write a team goal with an explicit owner, leading indicator and review date.",
+      "Plan a code-review exercise with a specific observation and follow-up.",
+      "Create a four-week delivery plan with a milestone that tests the largest uncertainty."
+    ],
+    "levels": ["Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "engineering-leadership",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "mentoring",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "project-planning",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "stakeholder-communication",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "technical-strategy",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Delivery dashboards", "decision logs", "planning boards"],
+    "projects": [
+      "Team delivery health review",
+      "Career growth conversation guide"
+    ],
+    "interviewTopics": [
+      "Team goals",
+      "Feedback loops",
+      "Risk tracking",
+      "Audience mapping"
+    ],
+    "salary": {
+      "inr": [1500000, 5000000],
+      "usd": [110000, 195000]
+    },
+    "demand": 77,
+    "trend": [68, 70, 69, 73, 74, 77],
+    "relatedRoles": [
+      "software-architect",
+      "technical-product-manager",
+      "xr-developer"
+    ]
+  },
+  {
+    "id": "technical-product-manager",
+    "name": "Technical Product Manager",
+    "domain": "Other CS",
+    "overview": "Defines technical product requirements and uses evidence to prioritize changes.",
+    "dayInLife": [
+      "Choose a success measure and a guardrail for a developer onboarding change.",
+      "Trace one product requirement from its user need to a verifiable test.",
+      "Write two versions of a release decision for engineering and customer support."
+    ],
+    "levels": ["Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "product-management",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "requirements-engineering",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "stakeholder-communication",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "user-research",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "product-analytics",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Analytics events", "roadmap board", "OpenAPI"],
+    "projects": [
+      "Developer API product spec",
+      "Instrumented feature rollout plan"
+    ],
+    "interviewTopics": [
+      "Problem discovery",
+      "Acceptance criteria",
+      "Escalation paths",
+      "Interview design"
+    ],
+    "salary": {
+      "inr": [1500000, 5000000],
+      "usd": [110000, 195000]
+    },
+    "demand": 78,
+    "trend": [69, 71, 70, 74, 75, 78],
+    "relatedRoles": [
+      "software-architect",
+      "engineering-manager",
+      "technical-writer"
+    ]
+  },
+  {
+    "id": "xr-developer",
+    "name": "AR / VR Developer",
+    "domain": "Other CS",
+    "overview": "Builds spatial interactions while measuring comfort and frame timing.",
+    "dayInLife": [
+      "Compare two locomotion controls using a documented comfort checklist.",
+      "Keep a virtual object anchored to a surface after the camera moves.",
+      "Draw a textured scene and document each transformation between spaces."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "virtual-reality",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "augmented-reality",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "computer-graphics",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "unity",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "human-computer-interaction",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Unity", "OpenXR", "Blender"],
+    "projects": [
+      "Accessible virtual gallery",
+      "Hand-interaction usability study"
+    ],
+    "interviewTopics": [
+      "Tracking spaces",
+      "Scene placement",
+      "Shader stages",
+      "Scenes and prefabs"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 63,
+    "trend": [65, 67, 66, 65, 64, 63],
+    "relatedRoles": [
+      "game-developer",
+      "software-architect",
+      "engineering-manager"
+    ]
+  },
+  {
+    "id": "iot-engineer",
+    "name": "IoT Engineer",
+    "domain": "Other CS",
+    "overview": "Connects constrained devices to dependable telemetry and update workflows.",
+    "dayInLife": [
+      "Design an offline buffer for a temperature sensor with intermittent connectivity.",
+      "Trace a reconnecting sensor and explain duplicate message handling.",
+      "Measure how a periodic sensor reading changes the energy budget."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "internet-of-things",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "mqtt",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "embedded-systems",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "electronics",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "networking",
+        "weight": 3,
+        "required": false
+      },
+      {
+        "skillId": "data-protection",
+        "weight": 2,
+        "required": false
+      }
+    ],
+    "tools": ["MQTT", "PlatformIO", "Node-RED"],
+    "projects": [
+      "Environmental sensor dashboard",
+      "Offline telemetry replay system"
+    ],
+    "interviewTopics": [
+      "Device identity",
+      "QoS levels",
+      "Power budgets",
+      "Signals and logic"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 75,
+    "trend": [66, 68, 67, 71, 72, 75],
+    "relatedRoles": [
+      "firmware-engineer",
+      "cloud-security-engineer",
+      "software-architect"
+    ]
+  },
+  {
+    "id": "quantum-associate",
+    "name": "Quantum Computing Associate",
+    "domain": "Other CS",
+    "overview": "Explores quantum circuits and compares simulated measurement distributions with theory.",
+    "dayInLife": [
+      "Simulate a Bell pair and compare measured frequencies with expected probabilities.",
+      "Approximate a matrix at two ranks and compare reconstruction errors.",
+      "Update a prior using a diagnostic result and explain the base-rate effect."
+    ],
+    "levels": ["Entry-level", "Mid-level", "Senior"],
+    "skills": [
+      {
+        "skillId": "quantum-computing",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "linear-algebra",
+        "weight": 5,
+        "required": true
+      },
+      {
+        "skillId": "probability",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "python",
+        "weight": 4,
+        "required": true
+      },
+      {
+        "skillId": "simulation",
+        "weight": 3,
+        "required": false
+      }
+    ],
+    "tools": ["Qiskit", "Jupyter", "NumPy"],
+    "projects": [
+      "Bell-state sampling notebook",
+      "Noise sensitivity experiment"
+    ],
+    "interviewTopics": [
+      "Qubits and measurement",
+      "Projections",
+      "Bayesian updates",
+      "Collections and control flow"
+    ],
+    "salary": {
+      "inr": [600000, 3000000],
+      "usd": [72000, 165000]
+    },
+    "demand": 54,
+    "trend": [56, 58, 57, 56, 55, 54],
+    "relatedRoles": ["rl-engineer", "software-architect", "engineering-manager"]
+  }
+]
