@@ -427,6 +427,28 @@ export function Onboarding() {
     [query, setQuery] = useState("");
   const role = roleById[draft.roleId] || roles[0],
     matches = searchSkills(query);
+  const conversation = useRef<HTMLDivElement>(null);
+  const previousStep = useRef(step);
+  useLayoutEffect(() => {
+    const direction = step < previousStep.current ? -1 : 1;
+    previousStep.current = step;
+    const media = gsap.matchMedia(conversation);
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      const content = conversation.current?.querySelectorAll(
+        ":scope > :not(.learn-wizard-nav):not(.learn-meta)",
+      );
+      if (content?.length)
+        gsap.from(content, {
+          x: direction * 16,
+          opacity: 0.45,
+          duration: 0.32,
+          stagger: 0.035,
+          ease: "power2.out",
+          clearProps: "transform,opacity",
+        });
+    });
+    return () => media.revert();
+  }, [step]);
   const finish = () => {
     setProfile(draft);
     start(draft.roleId, dateKey(new Date()));
@@ -462,7 +484,7 @@ export function Onboarding() {
             ))}
           </ol>
         </aside>
-        <div className="learn-conversation">
+        <div className="learn-conversation" ref={conversation}>
           <span className="learn-meta">Step {step + 1} of 5</span>
           <h2>{questions[step]}</h2>
           {step === 0 && (

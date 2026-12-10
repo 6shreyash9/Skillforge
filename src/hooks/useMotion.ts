@@ -127,6 +127,45 @@ export function RouteMotion({ path }: { path: string }) {
             opacity: 0.3,
             duration: 0.65,
           });
+        const heatmap = main.querySelector(".heatmap");
+        if (heatmap)
+          gsap.from(heatmap.children, {
+            opacity: 0.35,
+            scale: 0.55,
+            duration: 0.32,
+            ease: "power2.out",
+            stagger: { grid: [4, 14], from: "start", amount: 0.4 },
+            clearProps: "transform,opacity",
+            scrollTrigger: { trigger: heatmap, start: "top 94%", once: true },
+          });
+        const radar = main.querySelector(".radar");
+        if (radar) {
+          gsap
+            .timeline({
+              scrollTrigger: { trigger: radar, start: "top 94%", once: true },
+            })
+            .fromTo(
+              radar.querySelectorAll("polygon[fill='none']"),
+              { attr: { "stroke-dasharray": "1 1", "stroke-dashoffset": 1 } },
+              {
+                attr: { "stroke-dashoffset": 0 },
+                stagger: 0.09,
+                duration: 0.6,
+                ease: "power2.inOut",
+              },
+            )
+            .from(
+              radar.querySelector("polygon:last-of-type"),
+              {
+                scale: 0.1,
+                svgOrigin: "150 90",
+                opacity: 0.4,
+                duration: 0.45,
+                ease: "power2.out",
+              },
+              0.2,
+            );
+        }
         main.querySelectorAll("section").forEach((section, i) => {
           gsap.fromTo(
             section,
@@ -147,15 +186,13 @@ export function RouteMotion({ path }: { path: string }) {
             onEnter: (batch) =>
               gsap.from(batch, { y: 15, opacity: 0.6, stagger: 0.06 }),
           });
-        main
-          .querySelectorAll(".barRow i")
-          .forEach((el) =>
-            gsap.from(el, {
-              scaleX: 0.1,
-              duration: 0.7,
-              scrollTrigger: { trigger: el, start: "top 96%" },
-            }),
-          );
+        main.querySelectorAll(".barRow i").forEach((el) =>
+          gsap.from(el, {
+            scaleX: 0.1,
+            duration: 0.7,
+            scrollTrigger: { trigger: el, start: "top 96%" },
+          }),
+        );
         const quote = main.querySelector(".market h2 em");
         if (quote)
           gsap.to(quote, {

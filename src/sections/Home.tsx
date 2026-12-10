@@ -10,7 +10,7 @@ import {
   Minus,
   FileScan,
   AudioLines,
-  Map,
+  Map as MapIcon,
   Network,
   Activity,
   Command,
@@ -70,6 +70,41 @@ export default function Home() {
     [open, setOpen] = useState(-1);
   useLayoutEffect(() => {
     const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      const glyphs = rail.current?.querySelectorAll<SVGSVGElement>(".glyph");
+      if (!glyphs?.length) return;
+      // Observe the actual clipped rail so later cards draw when they slide into view.
+      const drawings = new Map<SVGSVGElement, gsap.core.Tween>();
+      const observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            drawings.get(entry.target as SVGSVGElement)?.play();
+            observer.unobserve(entry.target);
+          }
+        },
+        { threshold: 0.28 },
+      );
+      glyphs.forEach((glyph) => {
+        drawings.set(
+          glyph,
+          gsap.fromTo(
+            glyph,
+            {
+              attr: { "stroke-dasharray": "1 1", "stroke-dashoffset": 0.96 },
+            },
+            {
+              attr: { "stroke-dashoffset": 0 },
+              duration: 0.92,
+              ease: "power2.inOut",
+              paused: true,
+            },
+          ),
+        );
+        observer.observe(glyph);
+      });
+      return () => observer.disconnect();
+    });
     mm.add(
       "(min-width: 1000px) and (prefers-reduced-motion: no-preference)",
       () => {
@@ -226,9 +261,16 @@ export default function Home() {
               <em>purpose.</em>
             </h2>
             <span className="stepNumeral">
-              0{step + 1}
+              <span className="stepDigit" key={step}>
+                0{step + 1}
+              </span>
               <small> / 04</small>
             </span>
+            <div className="methodTrack" aria-hidden="true">
+              <i
+                style={{ transform: `scaleX(${(step + 1) / steps.length})` }}
+              />
+            </div>
           </div>
           <div className="stepList">
             {steps.map(([s, d], i) => (
@@ -268,7 +310,7 @@ export default function Home() {
           </Link>
           {[
             [
-              Map,
+              MapIcon,
               "Personal roadmap",
               "A phased plan built around your time and target role.",
               "/roadmap",
@@ -292,7 +334,7 @@ export default function Home() {
               "/job-match",
             ],
           ].map(([Icon, title, copy, url]) => {
-            const I = Icon as typeof Map;
+            const I = Icon as typeof MapIcon;
             return (
               <Link className="toolCard" key={String(url)} to={String(url)}>
                 <I />

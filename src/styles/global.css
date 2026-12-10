@@ -1502,3 +1502,61 @@ legend {
     bottom: 15%;
   }
 }
+.meshScan {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  border-right: 1px solid #d4ff3aab;
+  background: linear-gradient(90deg, transparent 80%, #d4ff3a05 92%, #d4ff3a24);
+}
+.field {
+  overflow: hidden;
+}
+.methodTrack {
+  width: min(190px, 70%);
+  height: 3px;
+  margin-top: 8px;
+  background: var(--line);
+}
+.methodTrack i {
+  display: block;
+  height: 100%;
+  background: var(--acid);
+  transform-origin: left;
+}
+.stepDigit {
+  display: inline-block;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stepDigit {
+    animation: method-digit-in 0.3s ease-out both;
+  }
+  .methodTrack i {
+    transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .stepList .active p,
+  .faqItem p {
+    animation: method-copy-in 0.28s ease-out both;
+  }
+}
+@keyframes method-digit-in {
+  from {
+    opacity: 0.3;
+    transform: translateY(0.15em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes method-copy-in {
+  from {
+    opacity: 0.45;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

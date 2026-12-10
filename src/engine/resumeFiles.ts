@@ -129,6 +129,8 @@ export function printDocument(
     ";margin:16mm}*{box-sizing:border-box}body{margin:0;color:#151721;background:white;font:10.5pt/1.46 Arial,sans-serif}.sf-paper h2{font-size:25pt;line-height:1.1;margin:0 0 3pt}.sf-paper h3,h3{font-size:11.5pt;margin:13pt 0 3pt;border-bottom:.5pt solid #87919a;padding-bottom:2pt;break-after:avoid}.sf-paper p{margin:1pt 0;white-space:pre-line;overflow-wrap:anywhere}.sf-paper .sf-paper-title{font-size:13pt}.sf-paper .sf-paper-contact{font-size:9.5pt}.sf-paper.classic,.sf-paper.research{font-family:Georgia,serif}.sf-paper.studio h2,.sf-paper.studio h3{color:#164442}.sf-paper.graduate{font-size:9.5pt;line-height:1.3}.sf-paper.principal h3{text-transform:uppercase;letter-spacing:.06em}.sf-paper.research h3{font-style:italic}.sf-paper h2,.sf-paper h3{break-after:avoid}.sf-paper-line{break-inside:avoid}h1{font-size:22pt}section{margin:10pt 0}li{margin-bottom:4pt}blockquote{margin:5pt 0}p{white-space:pre-line}button,input,select,.sf-noprint{display:none!important}";
   doc.head.append(style);
   const copy = doc.importNode(content, true);
+  const score = copy.querySelector<HTMLElement>("[data-final-score]");
+  if (score) score.textContent = score.dataset.finalScore!;
   for (const item of copy.querySelectorAll("details")) item.open = true;
   style.textContent +=
     ".sf-score-ring svg{display:none}.sf-score-ring strong{font:700 28pt Georgia}.sf-score-ring small{font:10pt Arial}.sf-rubric summary{font-weight:bold}.sf-rubric b{margin-left:6pt}.sf-rubric p{margin:2pt 0 7pt}.sf-tags a{color:inherit;margin-right:5pt}.sf-issue{break-inside:avoid}.sf-fixes b{margin-left:5pt}.sf-projection b{margin-left:6pt}";

@@ -231,6 +231,7 @@ function Radar({ known }: { known: Set<string> }) {
       {[20, 40, 60].map((r) => (
         <polygon
           key={r}
+          pathLength="1"
           points={domains.map((_, i) => pos(i, r).join(",")).join(" ")}
           fill="none"
           stroke="var(--line)"

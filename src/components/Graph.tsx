@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import gsap from "gsap";
 import { Link } from "react-router-dom";
 import { Box, Rotate3d, ScanLine } from "lucide-react";
 type V = [number, number, number];
@@ -36,7 +37,44 @@ function surface() {
 const mesh = surface();
 export function Graph() {
   const ref = useRef<HTMLCanvasElement>(null),
+    field = useRef<HTMLDivElement>(null),
     [dots, setDots] = useState(false);
+  useLayoutEffect(() => {
+    const media = gsap.matchMedia(field);
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap
+        .timeline({ defaults: { ease: "power2.out" } })
+        .fromTo(
+          ".meshScan",
+          { xPercent: -100, opacity: 0 },
+          { xPercent: 0, opacity: 1, duration: 0.85, ease: "power1.inOut" },
+        )
+        .to(".meshScan", { opacity: 0, duration: 0.22 })
+        .from(
+          ".corner",
+          {
+            scale: 1.8,
+            opacity: 0.2,
+            duration: 0.48,
+            stagger: 0.055,
+            clearProps: "transform,opacity",
+          },
+          0.12,
+        )
+        .from(
+          ".nodeLabel",
+          {
+            y: 7,
+            opacity: 0.25,
+            duration: 0.36,
+            stagger: 0.12,
+            clearProps: "transform,opacity",
+          },
+          0.32,
+        );
+    });
+    return () => media.revert();
+  }, [dots]);
   useEffect(() => {
     const cv = ref.current;
     if (!cv) return;
@@ -147,7 +185,7 @@ export function Graph() {
         </span>
         <span>FIG. 001</span>
       </div>
-      <div className="field">
+      <div className="field" ref={field}>
         <div className="crosshair horizontal" />
         <div className="crosshair vertical" />
         <span className="corner tl" />
@@ -158,6 +196,7 @@ export function Graph() {
           ref={ref}
           aria-label="A woven lime torus knot representing interconnected career skills"
         />
+        <span aria-hidden="true" className="meshScan" />
         <Link className="nodeLabel nodeA" to="/skills/typescript">
           TypeScript
         </Link>
@@ -292,7 +331,7 @@ export function Glyph({ kind = 0 }: { kind?: number }) {
       strokeWidth=".85"
     >
       {lines.map((d, i) => (
-        <path key={i} d={d} />
+        <path key={i} d={d} pathLength="1" />
       ))}
     </svg>
   );

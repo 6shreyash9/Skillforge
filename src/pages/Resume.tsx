@@ -1,4 +1,11 @@
-import { useMemo, useRef, useState, type ReactNode } from "react";
+import {
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
+import gsap from "gsap";
 import { Link, NavLink } from "react-router-dom";
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
@@ -690,8 +697,40 @@ const tags = (items: { id: string; name: string }[], empty: string) =>
     <p>{empty}</p>
   );
 function ScoreRing({ value }: { value: number }) {
+  const ring = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const el = ring.current;
+    if (!el) return;
+    const number = el.querySelector("strong")!;
+    const arc = el.querySelector("circle[pathLength]")!;
+    const media = gsap.matchMedia(el);
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap
+        .timeline({
+          defaults: { duration: 0.8, ease: "power2.out" },
+          scrollTrigger: { trigger: el, start: "top 96%", once: true },
+        })
+        .fromTo(
+          arc,
+          { strokeDashoffset: 100 },
+          { strokeDashoffset: 100 - value },
+          0,
+        )
+        .fromTo(
+          number,
+          { textContent: 0 },
+          { textContent: value, snap: { textContent: 1 } },
+          0,
+        );
+      return () => {
+        number.textContent = String(value);
+      };
+    });
+    return () => media.revert();
+  }, [value]);
   return (
     <div
+      ref={ring}
       className="sf-score-ring"
       role="img"
       aria-label={"Score " + value + " out of 100"}
@@ -713,13 +752,14 @@ function ScoreRing({ value }: { value: number }) {
           fill="none"
           stroke="var(--acid)"
           strokeWidth="5"
-          strokeDasharray={value + " 100"}
+          strokeDasharray="100 100"
+          strokeDashoffset={100 - value}
           transform="rotate(-90 60 60)"
           strokeLinecap="round"
         />
       </svg>
       <div>
-        <strong>{value}</strong>
+        <strong data-final-score={value}>{value}</strong>
         <small>/ 100</small>
       </div>
     </div>

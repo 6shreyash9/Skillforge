@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import gsap from "gsap";
 import { Link, useNavigate } from "react-router-dom";
 import {
   Search,
@@ -44,11 +45,26 @@ export default function Overlay({
     [visible, setVisible] = useState(0);
   const profile = useApp((s) => s.profile),
     end = useRef<HTMLDivElement>(null);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = ref.current;
-    el?.showModal();
-    return () => el?.close();
-  }, []);
+    if (!el) return;
+    el.showModal();
+    const media = gsap.matchMedia(el);
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap.from(el, {
+        y: mode === "mentor" ? 20 : -9,
+        scale: 0.985,
+        opacity: 0.5,
+        duration: 0.27,
+        ease: "power3.out",
+        clearProps: "transform,opacity",
+      });
+    });
+    return () => {
+      media.revert();
+      el.close();
+    };
+  }, [mode]);
   useEffect(() => {
     if (!dialog.length) return;
     const length = dialog[dialog.length - 1].a.length;
