@@ -22,6 +22,8 @@ npm run preview    # serve the production build locally
 
 For a production host, serve `dist/` over HTTPS and rewrite application routes to `/index.html`. Serve existing assets, `sw.js`, the manifest, and icons directly. Service workers also work on localhost. The development server intentionally leaves offline caching to production builds.
 
+On Vercel, set **Root Directory** to the directory containing this `package.json` and `vercel.json`. Use `.` if the repository starts here, or `skillforge` if the repository contains the enclosing workspace. The checked-in configuration builds with Vite, serves `dist`, and routes page URLs to the application shell. Fonts and styles ship in the same deployment.
+
 ## Architecture
 
 | Area | Implementation |

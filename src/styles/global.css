@@ -4,6 +4,25 @@
 @import "@fontsource/instrument-serif/latin-400-italic.css";
 @import "@fontsource/jetbrains-mono/latin-400.css";
 @tailwind utilities;
+/* Match fallback text widths while the bundled fonts are in flight. */
+@font-face {
+  font-family: "Inter Tight Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  font-weight: 400;
+  size-adjust: 96%;
+}
+@font-face {
+  font-family: "Inter Tight Fallback";
+  src: local("Arial Bold"), local("Liberation Sans Bold");
+  font-weight: 600;
+  size-adjust: 93%;
+}
+@font-face {
+  font-family: "Instrument Serif Fallback";
+  src: local("Times New Roman Italic"), local("Liberation Serif Italic");
+  font-style: italic;
+  size-adjust: 91%;
+}
 :root {
   --ink: #07080c;
   --ink-2: #0e1016;
@@ -17,8 +36,8 @@
   --ember: #ff6b3d;
   --violet-ash: #9b8cff;
   --mono: "JetBrains Mono", monospace;
-  --serif: "Instrument Serif", Georgia, serif;
-  --ui: "Inter Tight", Arial, sans-serif;
+  --serif: "Instrument Serif", "Instrument Serif Fallback", Georgia, serif;
+  --ui: "Inter Tight", "Inter Tight Fallback", Arial, sans-serif;
   color-scheme: dark;
   font-family: var(--ui);
   font-synthesis: none;

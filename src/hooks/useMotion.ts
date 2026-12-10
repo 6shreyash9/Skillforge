@@ -227,10 +227,19 @@ export function RouteMotion({ path }: { path: string }) {
     mm.add("(prefers-reduced-motion: reduce)", () => {
       gsap.fromTo(main, { opacity: 0.92 }, { opacity: 1, duration: 0.1 });
     });
-    const id = requestAnimationFrame(() => ScrollTrigger.refresh());
+    let mounted = true;
+    const id = requestAnimationFrame(() => {
+      ScrollTrigger.refresh();
+      if (document.fonts.status === "loading") {
+        void document.fonts.ready.then(() => {
+          if (mounted) ScrollTrigger.refresh();
+        });
+      }
+    });
     const ro = new ResizeObserver(() => ScrollTrigger.refresh(true));
     ro.observe(main);
     return () => {
+      mounted = false;
       cancelAnimationFrame(id);
       ro.disconnect();
       mm.revert();
