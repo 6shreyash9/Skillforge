@@ -38,7 +38,21 @@ const mesh = surface();
 export function Graph() {
   const ref = useRef<HTMLCanvasElement>(null),
     field = useRef<HTMLDivElement>(null),
+    camera = useRef({ travel: 0 }),
     [dots, setDots] = useState(false);
+  useLayoutEffect(() => {
+    const hero = field.current?.closest(".hero");
+    if (!hero) return;
+    const media = gsap.matchMedia();
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap.fromTo(camera.current, { travel: 0 }, {
+        travel: 1,
+        ease: "none",
+        scrollTrigger: { trigger: hero, start: 0, end: "bottom top", scrub: 0.24 },
+      });
+    });
+    return () => media.revert();
+  }, []);
   useLayoutEffect(() => {
     const media = gsap.matchMedia(field);
     media.add("(prefers-reduced-motion: no-preference)", () => {
@@ -109,8 +123,9 @@ export function Graph() {
       }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, W, H);
-      const a = -0.22 + time + (reduce.matches ? 0 : ax * 0.22),
-        b = 0.44 + (reduce.matches ? 0 : ay * 0.14),
+      const travel = reduce.matches ? 0 : camera.current.travel;
+      const a = -0.22 + time + travel * 1.1 + (reduce.matches ? 0 : ax * 0.22),
+        b = 0.44 + travel * 0.26 + (reduce.matches ? 0 : ay * 0.14),
         s = Math.min(W * 0.245, H * 0.288);
       const grid = mesh.map((row) =>
         row.map(([x, y, z]) => {

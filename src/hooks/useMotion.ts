@@ -3,6 +3,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import Lenis from "lenis";
+import { workspaceReveals } from "./workspaceReveals";
 import "lenis/dist/lenis.css";
 gsap.registerPlugin(ScrollTrigger, SplitText);
 let scroll: Lenis | undefined;
@@ -103,8 +104,19 @@ export function RouteMotion({ path }: { path: string }) {
     const mm = gsap.matchMedia(),
       main = document.querySelector("main");
     if (!main) return;
+    if (path !== "/") {
+      mm.add("(prefers-reduced-motion: no-preference)", () => workspaceReveals(main));
+    }
     mm.add("(prefers-reduced-motion: no-preference)", () => {
       const ctx = gsap.context(() => {
+        const hero = main.querySelector(".hero");
+        const intro = gsap.timeline({
+          delay: hero && document.querySelector(".boot") ? 0.4 : 0,
+          defaults: { ease: "power3.out" },
+        });
+        if (hero) {
+          intro.from(".heroLabel", { x: -12, opacity: 0.25, duration: 0.35, clearProps: "transform,opacity" }, 0);
+        }
         const heading = main.querySelector("h1");
         if (heading) {
           const split = SplitText.create(heading, {
@@ -113,20 +125,38 @@ export function RouteMotion({ path }: { path: string }) {
             mask: "words",
             aria: "auto",
           });
-          gsap.from(split.words, {
+          intro.from(split.words, {
             yPercent: 105,
             stagger: 0.045,
             duration: 0.58,
             ease: "power3.out",
-          });
+          }, hero ? 0.09 : 0);
         }
         const graph = main.querySelector(".graph");
         if (graph)
-          gsap.from(graph, {
+          intro.from(graph, {
             clipPath: "inset(0 0 0 13%)",
             opacity: 0.3,
             duration: 0.65,
+          }, 0.24);
+        if (hero) {
+          intro.from(".heroText > p, .heroText .actions, .heroText .privacy", {
+            y: 10, opacity: 0.3, stagger: 0.08, duration: 0.38, clearProps: "transform,opacity",
+          }, 0.32);
+          gsap.to(heading, {
+            y: -10, scale: 0.965, transformOrigin: "left center", ease: "none",
+            scrollTrigger: { trigger: hero, start: 0, end: "center top", scrub: 0.2 },
           });
+          const atlasTitle = main.querySelector(".atlas h2");
+          if (atlasTitle) {
+            gsap.timeline({
+              defaults: {ease: "power2.out"},
+              scrollTrigger: { trigger: atlasTitle, start: "clamp(top 98%)", end: "clamp(top 64%)", scrub: 0.22 },
+            })
+              .fromTo(".atlas .eyebrow i", {scaleX: 0.2, transformOrigin: "left"}, {scaleX: 1, duration: 0.4})
+              .fromTo(atlasTitle.querySelector("em"), {x: 12, opacity: 0.58}, {x: 0, opacity: 1, duration: 0.65}, 0.08);
+          }
+        }
         const heatmap = main.querySelector(".heatmap");
         if (heatmap)
           gsap.from(heatmap.children, {
@@ -166,9 +196,11 @@ export function RouteMotion({ path }: { path: string }) {
               0.2,
             );
         }
-        main.querySelectorAll("section").forEach((section, i) => {
+        if (hero) main.querySelectorAll("section").forEach((section, i) => {
+          // ScrollTrigger owns the outer transform of pinned sections, including after release.
+          const content = section.querySelector(":scope > .sectionHead, :scope > .process") ?? section;
           gsap.fromTo(
-            section,
+            content,
             { opacity: 0.8, y: i % 2 ? 12 : 16 },
             {
               opacity: 1,
@@ -179,20 +211,14 @@ export function RouteMotion({ path }: { path: string }) {
             },
           );
         });
-        const cards = main.querySelectorAll(".toolCard");
-        if (cards.length)
-          ScrollTrigger.batch(cards, {
-            start: "top 95%",
-            onEnter: (batch) =>
-              gsap.from(batch, { y: 15, opacity: 0.6, stagger: 0.06 }),
-          });
-        main.querySelectorAll(".barRow i").forEach((el) =>
+        main.querySelectorAll(".barRow i").forEach((el) => {
+          if (el.closest(".market")) return;
           gsap.from(el, {
             scaleX: 0.1,
             duration: 0.7,
             scrollTrigger: { trigger: el, start: "top 96%" },
-          }),
-        );
+          });
+        });
         const quote = main.querySelector(".market h2 em");
         if (quote)
           gsap.to(quote, {

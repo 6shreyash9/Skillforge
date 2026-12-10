@@ -95,6 +95,8 @@ function Boot() {
       ctx = gsap.context(() => {
         gsap
           .timeline({ onComplete: () => set(true) })
+          .from(".bootInner b", { y: 6, opacity: 0.2, duration: 0.25 }, 0)
+          .from(".bootLine", { scaleX: 0, duration: 0.38, ease: "power2.inOut" }, 0)
           .fromTo(
             "svg",
             { clipPath: "inset(100% 0 0)" },
@@ -130,6 +132,7 @@ function Boot() {
         <Activity />
         <b>SkillForge</b>
         <span ref={number}>000</span>
+        <i className="bootLine" />
       </div>
     </div>
   );
